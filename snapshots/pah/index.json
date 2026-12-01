@@ -8,8 +8,8 @@
     "tokenDecimals": 10,
     "ss58Prefix": 0
   },
-  "currentEra": 2361,
-  "activeEra": 2360,
+  "currentEra": 2371,
+  "activeEra": 2370,
   "historyDepth": 84,
   "eras": [
     2274,
@@ -95,7 +95,14 @@
     2356,
     2357,
     2358,
-    2359
+    2359,
+    2363,
+    2364,
+    2365,
+    2366,
+    2367,
+    2368,
+    2369
   ],
-  "updatedAtMs": "1795230720000"
+  "updatedAtMs": "1796114400000"
 }

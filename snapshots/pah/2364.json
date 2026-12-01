@@ -1,0 +1,6765 @@
+{
+  "chain": {
+    "schemaVersion": 1,
+    "chainKey": "pah",
+    "chainName": "Polkadot Asset Hub",
+    "genesisHash": "0x68d56f15f85d3136970ec16946040bc1752654e906147f7e43e9d539d7c3de2f",
+    "tokenSymbol": "DOT",
+    "tokenDecimals": 10,
+    "ss58Prefix": 0
+  },
+  "era": 2364,
+  "capturedAtMs": "1796114400000",
+  "activeEraStartMs": "1796038572000",
+  "eraDurationMs": "86400000",
+  "sessionsPerEra": 6,
+  "historyDepth": 84,
+  "totalStakerReward": "691771837078626",
+  "validatorIncentiveBudget": "229722581122267",
+  "totalRewardPoints": 41531740,
+  "totalStake": "9035721617563179261",
+  "sumIncentiveWeight": "6342701498",
+  "incentiveParams": {
+    "optimumSelfStake": "300000000000000",
+    "hardCapSelfStake": "1000000000000000",
+    "selfStakeSlopeFactor": {
+      "raw": 500000000,
+      "fraction": 0.5
+    }
+  },
+  "dapParams": {
+    "budgetAllocation": {
+      "buffer": {
+        "raw": 427000000,
+        "fraction": 0.427
+      },
+      "staker_rewards": {
+        "raw": 452000000,
+        "fraction": 0.452
+      },
+      "validator_incentive": {
+        "raw": 121000000,
+        "fraction": 0.121
+      }
+    },
+    "issuanceCadenceMs": "60000",
+    "maxElapsedPerDripMs": "600000",
+    "lastIssuanceTimestampMs": "1796114400000"
+  },
+  "validators": [
+    {
+      "address": "16hwkvDGzdLLyaZ9CyPfwg85ijEAJUoHKxKSu6oSfDVyZm9j",
+      "totalStake": "37443618348990246",
+      "ownStake": "100302996184818",
+      "nominatorCount": 6,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 105620,
+      "incentiveWeight": "10015138",
+      "nominators": []
+    },
+    {
+      "address": "14ET5TSjBfyVJdjCq6dEvyYqAAZYnYkfgJ3ybiQmNuvCd9QJ",
+      "totalStake": "29912146763566254",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 97740,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "15YG4rusYws4S3gdtoAZgu72veMQpcXrTFuu6PdZ6bfAdBDo",
+      "totalStake": "29911264434868636",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 105080,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "13pGeNgvzSbAStT7TSnE26ooYNKiDv2Xr5vqn9fmXF3Hh6T7",
+      "totalStake": "29585727200262118",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 97940,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "151oUM1gcZVTmW8BECC5KEJXFNEPb64o9SMSTyuxJuBLzjgF",
+      "totalStake": "29584854833099024",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 100860,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "13Q84dhb5zx1p3TvWdFKiZfbqcMAMJfrX5YqZLYdWJvVrnup",
+      "totalStake": "28497584754753632",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 103040,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "16PAquouFxwvB4fJ9wRsomMmgXnG5wD1wPrreCRybesoPd35",
+      "totalStake": "28496745595062629",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 106380,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "14KAfpDUUuHG2N7XpnPRRCRboeMfsF97KYCqLpkPTi4vY1dP",
+      "totalStake": "26887602826517547",
+      "ownStake": "150000000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 0,
+      "incentiveWeight": "12247448",
+      "nominators": []
+    },
+    {
+      "address": "15meKS5479deuMNSSJUMw8tc32VeUsAbWt9UbhXrSQR22rLs",
+      "totalStake": "26885972053671268",
+      "ownStake": "150000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 0,
+      "incentiveWeight": "12247448",
+      "nominators": []
+    },
+    {
+      "address": "15DJ6BzNKGYKtScD77hC1NEWe6iybp89A96kchPtkWyFWXLg",
+      "totalStake": "26580272391330357",
+      "ownStake": "131959604907409",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 101660,
+      "incentiveWeight": "11487367",
+      "nominators": []
+    },
+    {
+      "address": "13qsqBRWCaH12UsuKuaLuvW9M29FRjfxtZMmMMZLLi9JmyZc",
+      "totalStake": "26580140280667231",
+      "ownStake": "132431879170946",
+      "nominatorCount": 4,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 100820,
+      "incentiveWeight": "11507905",
+      "nominators": []
+    },
+    {
+      "address": "13jHcLP59Btr8hTFaa7jVdgYWPCNNdPqibC4gUWyocXY3kcx",
+      "totalStake": "26579449328474695",
+      "ownStake": "130333658514837",
+      "nominatorCount": 7,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 114280,
+      "incentiveWeight": "11416376",
+      "nominators": []
+    },
+    {
+      "address": "111B8CxcmnWbuDLyGvgUmRezDCK1brRZmvUuQ6SrFdMyc3S",
+      "totalStake": "26509364391945973",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 4,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 102580,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "12gandRebSiGHsyYyePTqcKghP2ij79QFRKv5AzqcaYNNiLN",
+      "totalStake": "26506614785992218",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 107260,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "13j3JLeuouKXMEDQR1gaDmPHUsH7fE39PY7bWwmahdrTW2Ur",
+      "totalStake": "26454978455775810",
+      "ownStake": "300000000000000",
+      "nominatorCount": 5,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 104820,
+      "incentiveWeight": "17320508",
+      "nominators": []
+    },
+    {
+      "address": "133Po8HamMwWMUpdkNCaQALkXvqbFcqDXZGX9QJszHHvX9UU",
+      "totalStake": "26453805314883961",
+      "ownStake": "300000000000000",
+      "nominatorCount": 6,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 103080,
+      "incentiveWeight": "17320508",
+      "nominators": []
+    },
+    {
+      "address": "13KVegZyG59EB3QGB5NP5f6Sq47FKdovcQYQQPvH6MqV7fPL",
+      "totalStake": "26453058744828922",
+      "ownStake": "300000000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 105960,
+      "incentiveWeight": "17320508",
+      "nominators": []
+    },
+    {
+      "address": "165EHkUK8wogvt8Mnuu6uwyzwx7Q4hs9wqy99JthKe8qzftf",
+      "totalStake": "26453037722193871",
+      "ownStake": "300000000000000",
+      "nominatorCount": 4,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 99900,
+      "incentiveWeight": "17320508",
+      "nominators": []
+    },
+    {
+      "address": "12BKKRpTjvL5suBjby2iQQvZK1GQ5QhyojL3jCBbjNcDhQtV",
+      "totalStake": "26452975739918587",
+      "ownStake": "300000000000000",
+      "nominatorCount": 7,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 101120,
+      "incentiveWeight": "17320508",
+      "nominators": []
+    },
+    {
+      "address": "15M2VGQjo643efAnkwf8TUBDxCpdFUKrXhFtKWdbPYjwX19i",
+      "totalStake": "26452841850532561",
+      "ownStake": "300000000000000",
+      "nominatorCount": 4,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 102660,
+      "incentiveWeight": "17320508",
+      "nominators": []
+    },
+    {
+      "address": "14s2uEZNDg64FsFasXWdCu1AhDuzdZaANMjKDVpGJHhanzMi",
+      "totalStake": "26452765800916241",
+      "ownStake": "300000000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 114600,
+      "incentiveWeight": "17320508",
+      "nominators": []
+    },
+    {
+      "address": "13T6yYqKhn5uW8wzUN9MQdiYwG8cwpmF87dwBEFEs5FWrPF2",
+      "totalStake": "26452046449106838",
+      "ownStake": "300000000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 107640,
+      "incentiveWeight": "17320508",
+      "nominators": []
+    },
+    {
+      "address": "138h5Ej5Rabet2LmPSmEjD9fmeTMiC3DTPqNj6PV2KfXgGRJ",
+      "totalStake": "26452026072706435",
+      "ownStake": "300000000000000",
+      "nominatorCount": 4,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 108680,
+      "incentiveWeight": "17320508",
+      "nominators": []
+    },
+    {
+      "address": "12CSDR6NYevr92DryYajyon9FB41T2wFGeKbvCiBt1DKGMq3",
+      "totalStake": "26451902189991119",
+      "ownStake": "300000000000000",
+      "nominatorCount": 4,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 105980,
+      "incentiveWeight": "17320508",
+      "nominators": []
+    },
+    {
+      "address": "14B5ZRPGNWGGqR3gFqj3HGUCDdPQegynxRVRhqEp5qMALFyg",
+      "totalStake": "26404277713403335",
+      "ownStake": "988465000000000",
+      "nominatorCount": 7,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 102420,
+      "incentiveWeight": "21728236",
+      "nominators": []
+    },
+    {
+      "address": "15XrzrDfmDf8nZG47Vwci7ZSDcLswzXEEn1ePDmCNDrfy4v2",
+      "totalStake": "26403925755505361",
+      "ownStake": "500007476962600",
+      "nominatorCount": 9,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 101240,
+      "incentiveWeight": "18708336",
+      "nominators": []
+    },
+    {
+      "address": "1Qzm54grkfvrnrtaqxdPNAwggLLy4zrggMpK9nZVNVfiefA",
+      "totalStake": "26270945000000000",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 16,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 110460,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "16K5HDyq7MqLGBV7gCTZbLef81n7WF5CzGdLuX6LxGZbFXou",
+      "totalStake": "26114638587826610",
+      "ownStake": "100406394715150",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 89160,
+      "incentiveWeight": "10020299",
+      "nominators": []
+    },
+    {
+      "address": "15qomv8YFTpHrbiJKicP4oXfxRDyG4XEHZH7jdfJScnw2xnV",
+      "totalStake": "25864323488948217",
+      "ownStake": "206016443705126",
+      "nominatorCount": 30,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 79680,
+      "incentiveWeight": "14353272",
+      "nominators": []
+    },
+    {
+      "address": "134Bw4gHcAaHBYx6JVK91b1CeC9yWseVdZqyttpaN5zBHn43",
+      "totalStake": "25864016007378922",
+      "ownStake": "206150178093219",
+      "nominatorCount": 160,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 105140,
+      "incentiveWeight": "14357930",
+      "nominators": []
+    },
+    {
+      "address": "14Y4s6V1PWrwBLvxW47gcYgZCGTYekmmzvFsK1kiqNH2d84t",
+      "totalStake": "25751769334944124",
+      "ownStake": "300016723682262",
+      "nominatorCount": 1230,
+      "pageCount": 3,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 111240,
+      "incentiveWeight": "17320628",
+      "nominators": []
+    },
+    {
+      "address": "13cc8DDGh4azcr37uYWewnoRqc3z7HuEMVUZiWqndpUSxG3z",
+      "totalStake": "25621461787795346",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 103180,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "12saCJhbWpiLRwrcUz23ZDFjtHoMb5s2RZo1bv4abv7NZNTm",
+      "totalStake": "25616898360341200",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 104880,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "16QuK5qdXsb7BdJ47p7r73RmyUAMpi27T2LnnkGa7xezUSDm",
+      "totalStake": "25616898360341199",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 104020,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "1vTaLKEyj2Wn9xEkUGixBkVXJAd4pzDgXzz9CuVjhVqhHRQ",
+      "totalStake": "25613956888977516",
+      "ownStake": "100050000000000",
+      "nominatorCount": 213,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 96820,
+      "incentiveWeight": "10002499",
+      "nominators": []
+    },
+    {
+      "address": "121gZtuuG6sq3BZp1UKg8oRLRZvp89SAYSxXypwDJjaSRJR5",
+      "totalStake": "25382361664948404",
+      "ownStake": "206602450729577",
+      "nominatorCount": 134,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 118820,
+      "incentiveWeight": "14373672",
+      "nominators": []
+    },
+    {
+      "address": "16SpacegeUTft9v3ts27CEC3tJaxgvE4uZeCctThFH3Vb24p",
+      "totalStake": "25381436583057893",
+      "ownStake": "100000000495009",
+      "nominatorCount": 146,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 108080,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "14xKzzU1ZYDnzFj7FgdtDAYSMJNARjDc2gNw4XAFDgr4uXgp",
+      "totalStake": "25381223445116023",
+      "ownStake": "100003101721494",
+      "nominatorCount": 87,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 101480,
+      "incentiveWeight": "10000155",
+      "nominators": []
+    },
+    {
+      "address": "1ufRSF5gx9Q8hrYoj7KwpzQzDNqLJdbKrFwC6okxa5gtBRd",
+      "totalStake": "25371879040443889",
+      "ownStake": "100000000000000",
+      "nominatorCount": 154,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 114760,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "14QBQABMSFBsT3pDTaEQdshq7ZLmhzKiae2weZH45pw5ErYu",
+      "totalStake": "25371757218734085",
+      "ownStake": "218632236172838",
+      "nominatorCount": 537,
+      "pageCount": 2,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 101460,
+      "incentiveWeight": "14786217",
+      "nominators": []
+    },
+    {
+      "address": "1zugcag7cJVBtVRnFxv5Qftn7xKAnR6YJ9x4x3XLgGgmNnS",
+      "totalStake": "25361508699702931",
+      "ownStake": "209999999928447",
+      "nominatorCount": 183,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 102680,
+      "incentiveWeight": "14491376",
+      "nominators": []
+    },
+    {
+      "address": "1LMtHkfrADk7awSEFC45nyDKWxPu9cK796vtrf7Fu3NZQmB",
+      "totalStake": "25349115595599914",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 107,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 102820,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "14cxMDpBNLsNEXWyCzked3zghzaYWXwoqGT4h12GqQXdVhmn",
+      "totalStake": "25337999046537734",
+      "ownStake": "194780146779553",
+      "nominatorCount": 101,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 96000,
+      "incentiveWeight": "13956365",
+      "nominators": []
+    },
+    {
+      "address": "1y6CPLgccsysCEii3M7jQF834GZsz9A3HMcZz3w7RjGPpBL",
+      "totalStake": "25314978460924795",
+      "ownStake": "810000000000000",
+      "nominatorCount": 69,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 105460,
+      "incentiveWeight": "20676073",
+      "nominators": []
+    },
+    {
+      "address": "16GDRhRYxk42paoK6TfHAqWej8PdDDUwdDazjv4bAn4KGNeb",
+      "totalStake": "25314705544630290",
+      "ownStake": "1050050983172621",
+      "nominatorCount": 196,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 107360,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "153YD8ZHD9dRh82U419bSCB5SzWhbdAFzjj4NtA5pMazR2yC",
+      "totalStake": "25309526071509751",
+      "ownStake": "156406604527319",
+      "nominatorCount": 753,
+      "pageCount": 2,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 100180,
+      "incentiveWeight": "12506262",
+      "nominators": []
+    },
+    {
+      "address": "1RJP5i7zuyBLtgGTMCD9oF8zQMTQvfc4zpKNsVxfvTKdHmr",
+      "totalStake": "25271971594982499",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 176,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 106400,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "16A1zLQ3KjMnxch1NAU44hoijFK3fHUjqb11bVgcHCfoj9z3",
+      "totalStake": "25247868472565768",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 39,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 104840,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "15uCAG6qK9qdx3EG3kyb5TFn83PgFUSQEioUgA9GLTjMFfq",
+      "totalStake": "25226349176596971",
+      "ownStake": "306310000000000",
+      "nominatorCount": 113,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 112900,
+      "incentiveWeight": "17365986",
+      "nominators": []
+    },
+    {
+      "address": "11uMPbeaEDJhUxzU4ZfWW9VQEsryP9XqFcNRfPdYda6aFWJ",
+      "totalStake": "25220624589133312",
+      "ownStake": "805860000000000",
+      "nominatorCount": 485,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 101200,
+      "incentiveWeight": "20651029",
+      "nominators": []
+    },
+    {
+      "address": "1jqkeJhuoRudNTVL5dV1qZf8RQtyzcf6ZT4yyvUQbKFktr8",
+      "totalStake": "25219592417243685",
+      "ownStake": "100000000000000",
+      "nominatorCount": 197,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 106340,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "13iPW4pSokbEQWomqZhwsyrMWuNspt6R1YnuCHXqUVvFYM1H",
+      "totalStake": "25213918720429180",
+      "ownStake": "100000000000000",
+      "nominatorCount": 67,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 107860,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "15ciPs3xZsJd86WFoijPs365f7viqGnubZ14aa9fGavyWJoM",
+      "totalStake": "25199405437061988",
+      "ownStake": "100000000000000",
+      "nominatorCount": 71,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 113760,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "148CkH8YBzA1pbudK1bMo2zUMHZwbucBVH8s3utwTS687UiR",
+      "totalStake": "25199076668961241",
+      "ownStake": "100000000000000",
+      "nominatorCount": 448,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 98300,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "12MgK2Sc8Rrh6DXS2gDrt7fWJ24eGeVb23NALbZLMw1grnkL",
+      "totalStake": "25192659037865912",
+      "ownStake": "201120000728520",
+      "nominatorCount": 299,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 110420,
+      "incentiveWeight": "14181678",
+      "nominators": []
+    },
+    {
+      "address": "13Q48Ep3PVpvXA1BeVcUhNJerLshsaeq4EdgPUHnemqJYmND",
+      "totalStake": "25188798046202374",
+      "ownStake": "100000000000000",
+      "nominatorCount": 133,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 109800,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "15a9ScnYeVfQGL9HQtTn3nkUY1DTB8LzEX391yZvFRzJZ9V7",
+      "totalStake": "25185247218022055",
+      "ownStake": "100000000000000",
+      "nominatorCount": 350,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 112220,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "14bUYpiF2oxVpmXDnFxBipSi4m9zYBThMZoLpY8bRQrPQNG1",
+      "totalStake": "25184899990619763",
+      "ownStake": "100000000000000",
+      "nominatorCount": 213,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 101160,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "15FctDfqPsFubuXo6UpKMQdbdCC3XXdnHsRMZ3DN6ZKPLrSu",
+      "totalStake": "25184423281945609",
+      "ownStake": "100000000000000",
+      "nominatorCount": 97,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 100260,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "11VR4pF6c7kfBhfmuwwjWY3FodeYBKWx7ix2rsRCU2q6hqJ",
+      "totalStake": "25148847920768849",
+      "ownStake": "100019798828817",
+      "nominatorCount": 863,
+      "pageCount": 2,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 106560,
+      "incentiveWeight": "10000989",
+      "nominators": []
+    },
+    {
+      "address": "141FXbEYs6vTwjN82h8zD8JGDNZW1qqgTt8KphUB1FqWG3BQ",
+      "totalStake": "25103891528953994",
+      "ownStake": "100010000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 100880,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "157wUw3289QR7E2bMnVUxzwMYQX69S14kuYWARVYs4d8YEdt",
+      "totalStake": "25103128471046006",
+      "ownStake": "100010000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 106160,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "14DE8GdKnNvgoXCLFq62ZjNz2zsGqnxXBsRMwNpiPip2JSFJ",
+      "totalStake": "25000495578101259",
+      "ownStake": "320007304000000",
+      "nominatorCount": 128,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 109940,
+      "incentiveWeight": "17464301",
+      "nominators": []
+    },
+    {
+      "address": "12ZCagpqrH2bmbuNkYr7LEmwEbiGQVdtTAnao2VkWQUgSQ9H",
+      "totalStake": "25000366216525521",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 105980,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "13iV9ARQmVmYdeMhRJug8Ho7jjQmz7RhJoMjY88yzYmTYC2g",
+      "totalStake": "25000366216525521",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 104880,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "12RJUS9xJZ3twUxj1TYQ5rovTQegn2bExaigJzkeAENHkyM3",
+      "totalStake": "25000366216525521",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 105700,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "1vRqSD1Pcx6UtPMvTB39f4c2Gwf1wbiJXQUk5MWHK4qVTHK",
+      "totalStake": "25000366216525521",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 107140,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "14ukxpv3yhc9Bbrd1uPqW1Hy3bA6yg46vx4WdF3xE8gty1Xx",
+      "totalStake": "25000366216525520",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 105580,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "15BcDP4PgTmicfgwNHZiscdWTfJfJqX2nSr8awqkbFcnbNBd",
+      "totalStake": "24999633783474479",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 105700,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "12hvp1Ud1jA5r4uHDqoTrpqyU1rYJKhvbj1yPVCrLAAhgTCR",
+      "totalStake": "24999633783474479",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 113760,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "16Z6sBPt97Tug47gs1TDc3HjAEG5eZo3FSfbx4zWcZZkdzua",
+      "totalStake": "24998901350423438",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 96680,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "15x643ScnbVQM3zGcyRw3qVtaCoddmAfDv5LZVfU8fNxkVaR",
+      "totalStake": "24992814235447017",
+      "ownStake": "100005572354498",
+      "nominatorCount": 192,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 110560,
+      "incentiveWeight": "10000278",
+      "nominators": []
+    },
+    {
+      "address": "12H9FfSYdQ4GrKc7tdxK8U6DitAZMqfnhB8gtHwd2rpCiZfN",
+      "totalStake": "24992607142397851",
+      "ownStake": "300000000559578",
+      "nominatorCount": 432,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 104300,
+      "incentiveWeight": "17320508",
+      "nominators": []
+    },
+    {
+      "address": "1429tQ2RK8xCwiVYYw7YVUFGX2rbASQN2maMExay7x18neoZ",
+      "totalStake": "24992544471212165",
+      "ownStake": "400000000618302",
+      "nominatorCount": 237,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 114080,
+      "incentiveWeight": "18027756",
+      "nominators": []
+    },
+    {
+      "address": "15kkg1mK1tCGgqqo3c1CghtKCQsBEAPPjYNNmmRT3r29FeRX",
+      "totalStake": "24965527880402866",
+      "ownStake": "102593107737386",
+      "nominatorCount": 549,
+      "pageCount": 2,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 104320,
+      "incentiveWeight": "10128825",
+      "nominators": []
+    },
+    {
+      "address": "12RMzjMzjSLaBaBMvCUUQWd5Y2t3HjfoSCDapxiqVfsrMJzc",
+      "totalStake": "24899611481059934",
+      "ownStake": "100000000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 105480,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "152uwgjphDeBwJVdefiPdaevzUFurN9K3S4NVL11tKvDtAv6",
+      "totalStake": "24897412626645640",
+      "ownStake": "100082808587517",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 98420,
+      "incentiveWeight": "10004139",
+      "nominators": []
+    },
+    {
+      "address": "145utdeMCvLh1EUfweBs1W7QmA6cNPwLf13s8knBeM3QUUS9",
+      "totalStake": "24896767022155928",
+      "ownStake": "100082438763781",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 103020,
+      "incentiveWeight": "10004121",
+      "nominators": []
+    },
+    {
+      "address": "13gqLn275L4sQtFjGBvsjsbkfLVVKjfTHKhhrjHferDcv7TU",
+      "totalStake": "24896766422870849",
+      "ownStake": "100081839478702",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 111000,
+      "incentiveWeight": "10004091",
+      "nominators": []
+    },
+    {
+      "address": "12CJw9KNkC7FzVVg3dvny4PWHjjkvdyM17mmNfXyfucp8JfM",
+      "totalStake": "24816654007960847",
+      "ownStake": "121794327514146",
+      "nominatorCount": 419,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 102140,
+      "incentiveWeight": "11036046",
+      "nominators": []
+    },
+    {
+      "address": "1hT5LC2keHNNKAC7zR5JFJ8CNBi5mXhuphP4Tt6YynijgnL",
+      "totalStake": "24747113490051827",
+      "ownStake": "200163437629760",
+      "nominatorCount": 4,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 113020,
+      "incentiveWeight": "14147912",
+      "nominators": []
+    },
+    {
+      "address": "12LCH7wmj8LAa4bXLq1iQnDbeZZfE9AUjvP7xqDNiR87fLdp",
+      "totalStake": "24743335129966858",
+      "ownStake": "200162872315708",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 113180,
+      "incentiveWeight": "14147892",
+      "nominators": []
+    },
+    {
+      "address": "12rdgpE54qjqyaBsmu753HKJ8A7Wm6UsgoLzP1FVUvHTyjPM",
+      "totalStake": "24707044195959970",
+      "ownStake": "261580000000000",
+      "nominatorCount": 51,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 115100,
+      "incentiveWeight": "16173435",
+      "nominators": []
+    },
+    {
+      "address": "14fu8gsdLTMvAWxq2c7DJxyfbcHmkFWcngxAkxmMtX3fDtk8",
+      "totalStake": "24705594725802492",
+      "ownStake": "200162592447593",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 101040,
+      "incentiveWeight": "14147882",
+      "nominators": []
+    },
+    {
+      "address": "12ryLNrg44r7Qv7oWZa2wK6PuzUmAMueyVHRBsyR5N6anEaV",
+      "totalStake": "24489496259396758",
+      "ownStake": "155956285301870",
+      "nominatorCount": 40,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 106320,
+      "incentiveWeight": "12488245",
+      "nominators": []
+    },
+    {
+      "address": "1HMQVknF2rGz2vBegqA9jU4NhZKQtW7nZTDQykgeSm8FgPa",
+      "totalStake": "24484825996700013",
+      "ownStake": "370944191671908",
+      "nominatorCount": 219,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 107620,
+      "incentiveWeight": "17825152",
+      "nominators": []
+    },
+    {
+      "address": "1fubfvdZ5VQpRqcbL2t2vxfnNd8wvEbxYxu4cioPLvoihTW",
+      "totalStake": "24483607707955354",
+      "ownStake": "452840000000000",
+      "nominatorCount": 127,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 109700,
+      "incentiveWeight": "18390486",
+      "nominators": []
+    },
+    {
+      "address": "13Jwza6bFLpn7QNbZAeuG1hDsMas82sf4oQzn95Xfq5zjXiN",
+      "totalStake": "24483109312138514",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 91480,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "15dkqtUvFT6VacBbFj2WCK5RMpUhcxzamSdamb1AyvsAsUyJ",
+      "totalStake": "24482392664515463",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 101980,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "1ERUvCzrrA5GfUfnQyxSjNPudMKEwcD5rtp661Dbfb4EdTG",
+      "totalStake": "24426073321312743",
+      "ownStake": "310000000000000",
+      "nominatorCount": 68,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 113120,
+      "incentiveWeight": "17392527",
+      "nominators": []
+    },
+    {
+      "address": "13wroNHV6aJEkUFJEx4NYv7kv5vgq4HypLAPSz347VVQbYj3",
+      "totalStake": "24353063998964116",
+      "ownStake": "300008505949551",
+      "nominatorCount": 105,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 116440,
+      "incentiveWeight": "17320569",
+      "nominators": []
+    },
+    {
+      "address": "1Gv7Cjh5i3GyRsBEHb98wu4TZif1XqrrCdwjFb1yr3N4HND",
+      "totalStake": "24319887080426031",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 109380,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "143NQm4Mq3JRxhqppcPo9MmM7NgHaZhBSkC9HxpFj1dh8dhS",
+      "totalStake": "24319175413950188",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 117800,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "13g1jocWqp5GByG4M4YxniPYgSUFqbfcmmpLzdo5pMWRQpkp",
+      "totalStake": "24110047631342031",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 103100,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "1wgjAMShwhWmXGFic3UnEaFfKZDwJak2C6BsVw7FxeZzTua",
+      "totalStake": "24110047631342031",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 109840,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "1zZvxwHE3vGmUfj93mt4wjUmW2kUrMofsb1fU6XBCHonbTU",
+      "totalStake": "24110047631342031",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 104080,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "14qnJRUGeoudgBPYUFRzymwD3eX1Tpwyu2WP7tvVncLmf8bX",
+      "totalStake": "24108637105973907",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 109320,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "13ocDcaBHc9jfFRzumE8eKRyKFJntmtxn2GbvHB5AGR8pJus",
+      "totalStake": "24102854173535963",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 103720,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "13yJTuW2jCaQxzMCtVMeKqNcQY4whFkz2ParBjr9azxht38t",
+      "totalStake": "24102854173535963",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 114240,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "14zHs7fUTP47btU68JHqnmLGqQFUY9YcpYzDbomk8aprEHAv",
+      "totalStake": "24102854173535962",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 104520,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "15CzUczHU4o4D8AQMYbbmAQM5BNLmQiCrb4fhQMD5dEnkGai",
+      "totalStake": "24102602517738613",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 105500,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "13rQrbXFkJP9bYygYof7mSdnDwtj8VdFd6yhG9FKAMrRAYN4",
+      "totalStake": "24102602517738613",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 105860,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "1fKfmpXKVixcPmdydqa7QbEApiFWPyy89uPaz5nVznyaTDx",
+      "totalStake": "24102602517738613",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 94280,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "16Ej7N2GK8rSDEGbiJtq3Gj4w1GcAryZPXMUsF994syUCJ8s",
+      "totalStake": "24101444087221660",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 109460,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "15n8UY7MtrLBeoGueaurhzRFuYP9chw3j9QWVgb3SvjQoo67",
+      "totalStake": "24101192446784161",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 114440,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "1d6po5LATxuHeAUTSRd61LGA6QWJ7dJRzi852kojKFLbL3t",
+      "totalStake": "24062725700499954",
+      "ownStake": "300001947123370",
+      "nominatorCount": 118,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 106380,
+      "incentiveWeight": "17320522",
+      "nominators": []
+    },
+    {
+      "address": "1bxnxTev14jMGab4QRXeafa7chTRHV7ZZ9e6GrKrrpXAHtM",
+      "totalStake": "24058428726878111",
+      "ownStake": "100000000000000",
+      "nominatorCount": 31,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 102900,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "14kpNbU4XjEHfYdqp95Gq3NkBWbgFd6J8Yjd2SneWNzvf1Yp",
+      "totalStake": "24054781128667723",
+      "ownStake": "152202444174513",
+      "nominatorCount": 70,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 109020,
+      "incentiveWeight": "12337035",
+      "nominators": []
+    },
+    {
+      "address": "16BEvxYpyRWPaFbtwCPzSCtHVKr1soViaobKojNWBH12U5dk",
+      "totalStake": "24054013923479692",
+      "ownStake": "240726293984092",
+      "nominatorCount": 112,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 102680,
+      "incentiveWeight": "15515356",
+      "nominators": []
+    },
+    {
+      "address": "145QiuMq8w1vBVXfwDVFxUSchdRZ6W1tTGb1uZ45TcoUskRC",
+      "totalStake": "24053688755208699",
+      "ownStake": "241157089054938",
+      "nominatorCount": 66,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 97900,
+      "incentiveWeight": "15529233",
+      "nominators": []
+    },
+    {
+      "address": "16A4n4UQqgxw5ndeehPjUAobDNmuX2bBoPXVKj4xTe16ktRN",
+      "totalStake": "24052453559041064",
+      "ownStake": "100000000802226",
+      "nominatorCount": 94,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 116180,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "16G8NDzxUeUbGiw2bFX3Wy7JwNEJz9U8B1smCFqqe4GPZbdN",
+      "totalStake": "23715807767562730",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 33,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 110160,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "13ougYD2SRkn88L14XiYCJc3mL7AzWoAMVdn1FwLumV49LjU",
+      "totalStake": "23714298233740437",
+      "ownStake": "100010000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 103120,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "12ZUGyCXMnBLSMreKFd1Ua5CCb1UBQF3x8iUxNwSkwPj3Wtr",
+      "totalStake": "23525455976075366",
+      "ownStake": "100000000000000",
+      "nominatorCount": 314,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 105760,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "14R9KbsqtCEcCYWFxuC3PWsAAuREL2cMZrsrfyXcCWh6KVv3",
+      "totalStake": "23523513463504505",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 106380,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "15pd5AjHCGwZ9KRDfENVkGoqpucPSpHsbpYXipE811qezJG9",
+      "totalStake": "23523513463504505",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 95340,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "1Ag2ErtkLLVjXNP4TYdPom39CFWmXFqXbPnrstdB4tNUaW8",
+      "totalStake": "23523513463504505",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 104100,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "1Kmfp4pKbspNG94nLgUzdoz526uMh9RojCNoFKr1GXrgodo",
+      "totalStake": "23500353327992676",
+      "ownStake": "1000010000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 100800,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "14xso8KpEUMD174VA7FQR9qSK5fg2tHGsQ1ftF3LVTC4R4vy",
+      "totalStake": "23499666672007324",
+      "ownStake": "1000010000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 108800,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "14vxzYNs1Z4fMyJyq1zNVTYP6VVMaH6y1VVgsmza1mqEw82a",
+      "totalStake": "23331580842075727",
+      "ownStake": "300050000000000",
+      "nominatorCount": 43,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 96280,
+      "incentiveWeight": "17320868",
+      "nominators": []
+    },
+    {
+      "address": "13oFuDu6dbG8Dwqb4ZYSaDeVhtp9a4dkyMyTsfPYCJkZpLmD",
+      "totalStake": "23015508821958474",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 103220,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "126F8XkXbMcHhXvo9j1U5WuK5Ki22bwvC86b7VgCvaDQ5dAw",
+      "totalStake": "23015508821958474",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 105240,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "1jG1udE8XzbBUHeV3ynXUoy86GHbkDph5BtEmSvoH8Q7EcR",
+      "totalStake": "23015508821958474",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 102080,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "12fhbceSqNTVCgL5C6jizU3A1vrWSpqFsS3Htmehhtvfbsai",
+      "totalStake": "23003334645523442",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 111080,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "13vb4EFLpxpWq9nFbqtA9pNzC9zmZTNkzTyHzQAYi3P1uASC",
+      "totalStake": "23003334645523442",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 102760,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "144sRkoojhqwALwp6GsW1MpfmeRLo1xk99uaWcYUFrkwNB7h",
+      "totalStake": "23003334645523442",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 97120,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "1DQkDESYrRsydiS2UpbvAbrEmex2jERepdCvnbn6LtE6rH9",
+      "totalStake": "23003235007346530",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 113040,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "14n4avNHVyAVAPN6J1GtHqKfyus7cMuG515eiMPn9iWtG21p",
+      "totalStake": "23003235007346529",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 107500,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "12M4cXUQCMunVHiTvcwuJJZbVXf9FBsL6NwzyF2r3kVAjbyt",
+      "totalStake": "23003235007346529",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 109720,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "16P6nQ6oigiaVm3GwvSLsNgDhmVpy23YRU5TiRPeQGShjRsi",
+      "totalStake": "22908515294722758",
+      "ownStake": "100010000000000",
+      "nominatorCount": 5,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 95580,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "13KMzebkh8xQQ9QUzYJyj5qdpKoarQFaU7LKNF1LWyPQp1p8",
+      "totalStake": "22906947430470223",
+      "ownStake": "100010000000000",
+      "nominatorCount": 4,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 99720,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "12DsYUto9AcKA4kRz1yLcGh13CTLe7LbUjDkMS8ZY8rCK4rn",
+      "totalStake": "22906805409955757",
+      "ownStake": "100010000000000",
+      "nominatorCount": 14,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 97520,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "14g5cxpdKcne2ZEXggWabRiBAyzjaxTZMeS3PNyDpFFxx9S2",
+      "totalStake": "22906625020828565",
+      "ownStake": "100010000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 103880,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "12bUkY5nrGyoXqBpxKDf88z5VQWzaUK83PCgyHtJ1UN1ujjU",
+      "totalStake": "22906325993383730",
+      "ownStake": "100010000000000",
+      "nominatorCount": 10,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 96960,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "12EXVfUgXj3Wqc8uQaHLhawTKFGn3WJvG66VdRVEnMB8JsW2",
+      "totalStake": "22853555321930226",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 106280,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "13kxuvahBExH8ALUbEZLYuvN5r2tqfhaGHV96XkvTj91jNhR",
+      "totalStake": "22853529058546840",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 103020,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "15aUqWw8z9aTMibG8C1MFjUFd3YJ34ovidjwQvUefvizUVds",
+      "totalStake": "22852702056555614",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 98420,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "155faHB5aMTL4pgmdmUEyNjt2jAdVe7pwqZ6gf8DgySL9Kc3",
+      "totalStake": "22852482502762953",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 108320,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "12XpkUCKknYTeEfpuCxno6fZP2LXTQpZsi9J2rKFwp7XqJQK",
+      "totalStake": "22375326161593042",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 106020,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "12wfarRGazG22KHax9mXhe3gNLhEWad5kWkjSmRRjraszJq8",
+      "totalStake": "22375326161593042",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 103960,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "12dJcY2cjTPs2We4utQfCCdTkS4UkRsmiG68Paizae3WRkRk",
+      "totalStake": "22375326161593042",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 110460,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "14xFgZ3hErdiduYFVjXncotommRPfnH8aA6Qvu5hyREMuUGP",
+      "totalStake": "22374021515220874",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 96820,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "12kfhcuKzM1WMwweyz3inYeYivufQguWVqkCh8Qz98JHKz7Q",
+      "totalStake": "22201851340386184",
+      "ownStake": "100010000000000",
+      "nominatorCount": 10,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 109840,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "13Qh1MjFX8C31GguPGzzQT6PqUEGfrBkdsVXqHyx7k6PJmEF",
+      "totalStake": "22201244717353431",
+      "ownStake": "100010000000000",
+      "nominatorCount": 4,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 113760,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "144mEFX4Cj9KTdbjS5w2iFrjwyhFnDrEJfXU2VNFa7EaUfgw",
+      "totalStake": "22198923866056564",
+      "ownStake": "100010000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 108080,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "15ba93BbFArbPPydSz5EMMRAfhV1NVMRccfpYaAsYVhBUzYv",
+      "totalStake": "22197993810718055",
+      "ownStake": "100010000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 96320,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "1Y7eWuJarw1MUMf13YQiiTrgq2GAxzF4YR4JATi6G4a6Pgx",
+      "totalStake": "22197793446744554",
+      "ownStake": "100010000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 95140,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "1Ki7BgQXWVqptuQzYCZxdMj8inHhDePvQTJiFr3XvBQWkRP",
+      "totalStake": "22197786471511231",
+      "ownStake": "100010000000000",
+      "nominatorCount": 5,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 100700,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "14tqhjkG5BQMZeT3Wh4F24u6Dynfmpdg5zJssJF6akbJSTGq",
+      "totalStake": "22197174482699834",
+      "ownStake": "100010000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 110620,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "1RFEB8hM8DSBojiSZPydc2CrozNutn65BAypYMzpNxSTFsZ",
+      "totalStake": "22196904760344230",
+      "ownStake": "100010000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 103280,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "16Rtxs1CuR6EgQEsi2yJ4YFRFRwRakXShMCAuGW2MKRwpjHo",
+      "totalStake": "22196208599654061",
+      "ownStake": "100010000000000",
+      "nominatorCount": 5,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 107780,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "16h4aS5jLtFikqusVqw8BcfferZfDqKnJSCWZeqzpjvh3xni",
+      "totalStake": "22051446356148331",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 105180,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "1214KFZUFYG2zD7NuLYrV7vzGh3jwqMjnkgjsDecPxVtXRt3",
+      "totalStake": "22049027237354085",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 102760,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "13JPaXDg9L5yossz3bfJq3rYLkR1NjVrX21Qs37Ug74pnHXm",
+      "totalStake": "22047397874022407",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 116680,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "16jR5CebpbevxhtVzGM13YvTCbdcWB9QkRYUcHKyrgjszAAU",
+      "totalStake": "22046463721675441",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 110400,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "12kvRzomcS6E6rv7KBAJASmcUFdpb8Gof79fZTRvaNZZMmNC",
+      "totalStake": "22002924972612971",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 103440,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "151TdoFxZJeHCoaPGRfgtQB8h42YfDyooGFghckNoeRez8Dr",
+      "totalStake": "22000194972612971",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 101240,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "143BcvXhNm2CUu8b3R2hs9xgepAWVcmS7ZHyfPQBiPRcX1zc",
+      "totalStake": "22000194972612971",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 97940,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "168eeGjZuGAA8xcc9Yuy9nb6MUFDZrKpQf9h46dhMqkqB3ge",
+      "totalStake": "21998913222431538",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 106400,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "125Wmq62BSAWy98AowAr9gHAqV5Z9JAuMw7pR5eVsUfNecaz",
+      "totalStake": "21889155162873258",
+      "ownStake": "107539365654556",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 98220,
+      "incentiveWeight": "10370118",
+      "nominators": []
+    },
+    {
+      "address": "135kHuwRnK8JjzDzFcPsHzLaJVFAQjendfzBX76oQixqp3U4",
+      "totalStake": "21889154528710582",
+      "ownStake": "103017443996226",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 106700,
+      "incentiveWeight": "10149750",
+      "nominators": []
+    },
+    {
+      "address": "13HdzfjZSu2CQysWphxe98moWQmRuUuNYXrEHnGhRBtqb3ao",
+      "totalStake": "21882982477393415",
+      "ownStake": "103027554699257",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 108660,
+      "incentiveWeight": "10150248",
+      "nominators": []
+    },
+    {
+      "address": "12iJqzRBHk1e8MFf8JPFhfR7VGG8yu3aoXFb2yDAsFZGkhmG",
+      "totalStake": "21882978230749198",
+      "ownStake": "103430533696828",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 106180,
+      "incentiveWeight": "10170080",
+      "nominators": []
+    },
+    {
+      "address": "12gX8cV91RKicwkdxkQmgwHTeYkLqRNV2ufLEgCnPKX6SMZ4",
+      "totalStake": "21882564960887956",
+      "ownStake": "103017263835585",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 102800,
+      "incentiveWeight": "10149742",
+      "nominators": []
+    },
+    {
+      "address": "129Mxp5pET3wEMi6n2rMJhcdAsKGJgDjRJfZZo79bDcAB9iM",
+      "totalStake": "21881999835440258",
+      "ownStake": "107794020925439",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 94120,
+      "incentiveWeight": "10382389",
+      "nominators": []
+    },
+    {
+      "address": "12NkLRiJmcr71pEEP4bhGaLzP2RKBaZEZAuMdso21vgMKdTb",
+      "totalStake": "21881850366568045",
+      "ownStake": "107802014213044",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 102360,
+      "incentiveWeight": "10382774",
+      "nominators": []
+    },
+    {
+      "address": "12rqMzD7YobTQJ17b1M5DwpwQfTuLxLt7WghdzvaUCdqZ6J6",
+      "totalStake": "21881519224248317",
+      "ownStake": "103292300252165",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 109480,
+      "incentiveWeight": "10163281",
+      "nominators": []
+    },
+    {
+      "address": "13EhhQjpyvAAdhLZg11z6WxpeZrksop9DXYfb5PaW8eBG2bo",
+      "totalStake": "21881489122394834",
+      "ownStake": "102530360504031",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 106260,
+      "incentiveWeight": "10125727",
+      "nominators": []
+    },
+    {
+      "address": "128m4AXyYdLednBdrN3G99eJ2BokcFM5ixAx8QcnoZ88kuUN",
+      "totalStake": "21880668149419604",
+      "ownStake": "102987310023826",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 114060,
+      "incentiveWeight": "10148266",
+      "nominators": []
+    },
+    {
+      "address": "12EM1ehq3Bf4fPWE842uf7t2jWYD51w2ZgyLp51VuAc2Qt8Q",
+      "totalStake": "21880635476735881",
+      "ownStake": "107760182643880",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 106840,
+      "incentiveWeight": "10380760",
+      "nominators": []
+    },
+    {
+      "address": "15Q7LRbAKrVExHs9xtrhDKuNmPApo4iBQdJp3k11YMDjTF2f",
+      "totalStake": "21825775907887379",
+      "ownStake": "11000000000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 98340,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "14oRE62MB1SWR6h5RTx3GY5HK2oZipi1Gp3zdiLwVYLfEyRZ",
+      "totalStake": "21818712942937689",
+      "ownStake": "200000000000000",
+      "nominatorCount": 4,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 114560,
+      "incentiveWeight": "14142135",
+      "nominators": []
+    },
+    {
+      "address": "1Ew5wAsMtvbRdd4RdxSheLpEkSRc718gtcfTv8EmgzEbknA",
+      "totalStake": "21818291243409776",
+      "ownStake": "100010000000000",
+      "nominatorCount": 7,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 109660,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "15UjmGk7qn992vQ2TjQzVSYrrbM3eMUHReCF5TxL7RmpjpJn",
+      "totalStake": "21817351212454508",
+      "ownStake": "100010000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 95140,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "12oyrzYfsjH1SMJ4oydkibQNeS6k8uzk5DbymP8YkkJpaYbF",
+      "totalStake": "21817280363720391",
+      "ownStake": "101050000000000",
+      "nominatorCount": 8,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 117100,
+      "incentiveWeight": "10052362",
+      "nominators": []
+    },
+    {
+      "address": "14PcQATAfyrnRqonzB7jpdjM5Kvi1BDvQSe6V2yAj5VorCh4",
+      "totalStake": "21744248531924351",
+      "ownStake": "100000000000000",
+      "nominatorCount": 32,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 113920,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "122FyLnUC86B5Me9azH6c18TMM4C6CnronoXUtypXTtk5mJ5",
+      "totalStake": "21743877579924877",
+      "ownStake": "100000000000000",
+      "nominatorCount": 52,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 105640,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "13hBJBZRNsYkaPyFJoR54q7n92mCk36Psvekr6SDb2CNDrw9",
+      "totalStake": "21649460093929268",
+      "ownStake": "108087772830055",
+      "nominatorCount": 18,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 107300,
+      "incentiveWeight": "10396526",
+      "nominators": []
+    },
+    {
+      "address": "16dxR6nczY4FnZPPx91CYKD2fB1GjV1ihDsxcMSXYnhzqJtZ",
+      "totalStake": "21648367873250992",
+      "ownStake": "100000000000000",
+      "nominatorCount": 101,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 103320,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "1jZ2mTFyy7pyERHTG4nMUHRmDb9tCzkQREtK6cRD6mRkHuP",
+      "totalStake": "21646238177723793",
+      "ownStake": "100000000000000",
+      "nominatorCount": 95,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 108280,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "14das6GvVjXMFf6PysheHX9ek59fCgH3MhnvQ2aNLD9n8VDV",
+      "totalStake": "21536759322723404",
+      "ownStake": "200000000000000",
+      "nominatorCount": 7,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 96120,
+      "incentiveWeight": "14142135",
+      "nominators": []
+    },
+    {
+      "address": "16aHTtVyQe61KJkcciSVtnEJ3ThNdErNsY223JTBvd7U5xfb",
+      "totalStake": "21536413140518885",
+      "ownStake": "200000000000000",
+      "nominatorCount": 23,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 115700,
+      "incentiveWeight": "14142135",
+      "nominators": []
+    },
+    {
+      "address": "13AxoWJYFEHxjrFYvjNCsad8XMqnbhEgH3G2ULPjiuudywNJ",
+      "totalStake": "21536208595176052",
+      "ownStake": "200000000000000",
+      "nominatorCount": 37,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 580,
+      "incentiveWeight": "14142135",
+      "nominators": []
+    },
+    {
+      "address": "14gR76wiFhWSuzftMCmkJDJLW6MZg2r78RUz4KLBrBFbgTR9",
+      "totalStake": "21536188830395972",
+      "ownStake": "200000000000000",
+      "nominatorCount": 4,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 59720,
+      "incentiveWeight": "14142135",
+      "nominators": []
+    },
+    {
+      "address": "14aAaj2oHD4qQvSdGdV138Mr7Sr3jT5qXNWGzAyMUBfsysJC",
+      "totalStake": "21536101693474999",
+      "ownStake": "1400019488796815",
+      "nominatorCount": 4,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 20240,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "14g5vMTk5CR9ZUM4Ji2jkwTHuycmUJthEYCYUfj8mQLSks4p",
+      "totalStake": "21536021275437703",
+      "ownStake": "200000000000000",
+      "nominatorCount": 5,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 104980,
+      "incentiveWeight": "14142135",
+      "nominators": []
+    },
+    {
+      "address": "13Ybj8CPEArUee78DxUAP9yX3ABmFNVQME1ZH4w8HVncHGzc",
+      "totalStake": "21535806618186022",
+      "ownStake": "820980000000000",
+      "nominatorCount": 6,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 97480,
+      "incentiveWeight": "20742347",
+      "nominators": []
+    },
+    {
+      "address": "14sMwQdRHxFLmjqp14FCxsCjAe98BWf5EqY8obbF8YYvKnHq",
+      "totalStake": "21492794263048796",
+      "ownStake": "100010000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 88140,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "13iTwLiWy8jcZsUgeSJjvooy3wAhedrBq9yapo4QzhTH2npU",
+      "totalStake": "21492693826952787",
+      "ownStake": "100010000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 103920,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "13sbui4Y5u8qvE7BQjWW9tZ6fQCXHPeaVLBiUADHUQ19b8NJ",
+      "totalStake": "21492305914506222",
+      "ownStake": "100010000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 101020,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "16LReiXssAN4ZcnDwph7Tt1UvZrUKWFh7EAjNXKpreVLPybi",
+      "totalStake": "21492277665097825",
+      "ownStake": "100010000000000",
+      "nominatorCount": 6,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 104480,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "15xn6gRCCB28TbNMQr4jpQ6pTTmqZ2PAkmfYz9tDaTwncMh",
+      "totalStake": "21491984697515585",
+      "ownStake": "100010000000000",
+      "nominatorCount": 11,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 76500,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "15XMg2NaaBguwfme1ny2FSuhEGpgqwbKEzvdHiZHi1SKFqea",
+      "totalStake": "21491727518549203",
+      "ownStake": "100010000000000",
+      "nominatorCount": 5,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 112940,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "14WLfLvnZgZYWi1xiN5bJB6Tok6QcLiN5uSqLm3dqGCMFPvb",
+      "totalStake": "21491641874878690",
+      "ownStake": "100010000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 103780,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "12TemnsyrwfMXRsdUsnpeQGAof8nnoNRib8hDUivzAsBkr2t",
+      "totalStake": "21491449823329713",
+      "ownStake": "100010000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 104260,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "13DXEEVtyqbhCJzFVPTUk31oTzBxCJQtButgWGhrUdYu5muM",
+      "totalStake": "21490055429159990",
+      "ownStake": "100010000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 103440,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "14KMk2VFFtktgmzFJmkg98eBSXNisFivHB5yLFVDBemt7HmM",
+      "totalStake": "21452390629999946",
+      "ownStake": "102554344677227",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 111700,
+      "incentiveWeight": "10126911",
+      "nominators": []
+    },
+    {
+      "address": "13kHKPx5e4eij17dMY9VM6FYpgTgeSpyzycD8nFS4ryHCWvH",
+      "totalStake": "21448144263672878",
+      "ownStake": "102783929963897",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 111020,
+      "incentiveWeight": "10138240",
+      "nominators": []
+    },
+    {
+      "address": "149R3aRyTdFgEFxVm4jMrJPWKovNWnenwBU59pwKstK1WxYn",
+      "totalStake": "21447938159168213",
+      "ownStake": "107913165166463",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 109560,
+      "incentiveWeight": "10388126",
+      "nominators": []
+    },
+    {
+      "address": "15FnaYJgNxKEWDXTo37o4jJALR8LGCa733i383Sd4uVFNEke",
+      "totalStake": "21447322747384810",
+      "ownStake": "102952046183286",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 100200,
+      "incentiveWeight": "10146528",
+      "nominators": []
+    },
+    {
+      "address": "15QxwBnGL1yVRahK7256PwktnzudSxdqk9UZv2zR7WmRT7eq",
+      "totalStake": "21447238254523461",
+      "ownStake": "102941490257088",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 101720,
+      "incentiveWeight": "10146008",
+      "nominators": []
+    },
+    {
+      "address": "14GYs3Uzfyb9m99vx7chvJDA4sRzybNa31Xpdf9fRg2iGQPY",
+      "totalStake": "21447043058258899",
+      "ownStake": "103257946372215",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 104200,
+      "incentiveWeight": "10161591",
+      "nominators": []
+    },
+    {
+      "address": "15DXu9orHDS2YdMjmw5HF9SDegZUwBRRbik5rzKc6ESX93P9",
+      "totalStake": "21446818387124815",
+      "ownStake": "102521622858442",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 111340,
+      "incentiveWeight": "10125296",
+      "nominators": []
+    },
+    {
+      "address": "149rx3c6t2wTYHtaAoRXN6a2dqizKrTsrgqcPCkEQvG37dSo",
+      "totalStake": "21446638536563384",
+      "ownStake": "108071768238725",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 104320,
+      "incentiveWeight": "10395757",
+      "nominators": []
+    },
+    {
+      "address": "14ECgoWKjmEWgeYUoFqXrn6JK7CoM8rkS5Ff6pner4QzA2YR",
+      "totalStake": "21446635959466270",
+      "ownStake": "103547034151854",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 106420,
+      "incentiveWeight": "10175806",
+      "nominators": []
+    },
+    {
+      "address": "16hvDpoXsnBm8RqS88eSMMr1vhgCibmJxcKedHFbwc7kSBYN",
+      "totalStake": "21431459320541867",
+      "ownStake": "107733516471870",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 101160,
+      "incentiveWeight": "10379475",
+      "nominators": []
+    },
+    {
+      "address": "1LVDmPY5LfuHE3eLTzGCejQzPyroDd6JKJBndTDJsS4J9Ji",
+      "totalStake": "21429112701888511",
+      "ownStake": "107699327292042",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 104860,
+      "incentiveWeight": "10377828",
+      "nominators": []
+    },
+    {
+      "address": "1PHCVBKug8kUQXLpHVhx4Bgm1xvQLqaXacWwK7SSBL7yRja",
+      "totalStake": "21427921107437413",
+      "ownStake": "107945125012351",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 108700,
+      "incentiveWeight": "10389664",
+      "nominators": []
+    },
+    {
+      "address": "1xk7F3ocWwCyyUA9LCoJXgBHBFbPhgRducMkUqKT7xHd69r",
+      "totalStake": "21426452320664981",
+      "ownStake": "103084259370060",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 109760,
+      "incentiveWeight": "10153041",
+      "nominators": []
+    },
+    {
+      "address": "1hxgERhQsKXjFhk2HnUUYznTpFrAj74XrpRpdGGvnhZ4W6R",
+      "totalStake": "21426401965370867",
+      "ownStake": "107714798986565",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 119980,
+      "incentiveWeight": "10378574",
+      "nominators": []
+    },
+    {
+      "address": "16cvQSJgxdjL11idCN9Ur6Y8WmZrCozjtUmuKtbbs7gvMQAR",
+      "totalStake": "21426226944425238",
+      "ownStake": "108010823300886",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 99680,
+      "incentiveWeight": "10392825",
+      "nominators": []
+    },
+    {
+      "address": "151oCCvw1aZS8TZHzvAj6J3zJec7ZLEKRj6FVWhzVGbTXTG1",
+      "totalStake": "21409636650691221",
+      "ownStake": "363090000000000",
+      "nominatorCount": 13,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 102360,
+      "incentiveWeight": "17769988",
+      "nominators": []
+    },
+    {
+      "address": "127zarPDhVzmCXVQ7Kfr1yyaa9wsMuJ74GJW9Q7ezHfQEgh6",
+      "totalStake": "21386688445957160",
+      "ownStake": "302706741354536",
+      "nominatorCount": 509,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 100900,
+      "incentiveWeight": "17340031",
+      "nominators": []
+    },
+    {
+      "address": "13JuwkvSqGUDo8zErgfC9ivGfKfcdDyceFkvh9NW4wz7NbuF",
+      "totalStake": "21382459036553153",
+      "ownStake": "303084513456267",
+      "nominatorCount": 65,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 109020,
+      "incentiveWeight": "17342754",
+      "nominators": []
+    },
+    {
+      "address": "149wnNr8WNKj5ywPp6h9mrtwJuwswtW1x2qjZHKnN8XHHMEe",
+      "totalStake": "21358590167487963",
+      "ownStake": "103071451980138",
+      "nominatorCount": 7,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 111340,
+      "incentiveWeight": "10152411",
+      "nominators": []
+    },
+    {
+      "address": "13xTKARCtSSTtveDMuTz6s3t9nb1cU1Qasi3iA7BiHobxUdy",
+      "totalStake": "21355791160648685",
+      "ownStake": "101010000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 96920,
+      "incentiveWeight": "10050373",
+      "nominators": []
+    },
+    {
+      "address": "167PDZ9Th5rLRXJFaG3BpZFWXMZoYSRoRcdEj1YR42diDfHE",
+      "totalStake": "21355464167941497",
+      "ownStake": "101010000000000",
+      "nominatorCount": 4,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 114700,
+      "incentiveWeight": "10050373",
+      "nominators": []
+    },
+    {
+      "address": "121MoEeXB7xYcyww8w77C2SxjcSKaxfGURQebibU28G3Tb7D",
+      "totalStake": "21355290955778688",
+      "ownStake": "101000000000000",
+      "nominatorCount": 10,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 101780,
+      "incentiveWeight": "10049875",
+      "nominators": []
+    },
+    {
+      "address": "1EzqNHr9YZjfHeCXvFrTLt1a814EAf3WBw8BDZBoHP1zvDn",
+      "totalStake": "21355007814707681",
+      "ownStake": "101010000000000",
+      "nominatorCount": 5,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 97420,
+      "incentiveWeight": "10050373",
+      "nominators": []
+    },
+    {
+      "address": "12uHpa5VLMW2kqnc7EPauggWhhapncBz4FtB6VpFSDNPdi8y",
+      "totalStake": "21354127276285759",
+      "ownStake": "101010000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 110780,
+      "incentiveWeight": "10050373",
+      "nominators": []
+    },
+    {
+      "address": "15obLH9MxzvqKHyb5JpSxku4KsejjvuWn1tiRVBGCZ3HfT1H",
+      "totalStake": "21354059082358143",
+      "ownStake": "101010000000000",
+      "nominatorCount": 4,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 108120,
+      "incentiveWeight": "10050373",
+      "nominators": []
+    },
+    {
+      "address": "14g7XsFWsMpsPNkwQNhdHfsqKRehdRbpPLaGVTEhBe4Pt3Eu",
+      "totalStake": "21353901033036003",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 131,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 104140,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "1jbUHVCrwyKtUmoCZ4sJousx1og8aoP1HEyFcAW6xvdKYCU",
+      "totalStake": "21344188185367288",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 8,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 111140,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "167ePSNFzjb2jrBqqCqkWMcH728onmjVYYzozYsZQHwReqRJ",
+      "totalStake": "21343816673063311",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 6,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 97240,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "13MqUAZVA2KEy3EChkzuVqdwPpe51DbmzDhLtxaca596W5S4",
+      "totalStake": "21343441043430390",
+      "ownStake": "1002255768236962",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 101360,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "15fMqfNt5i2yz1Nq6fHAbmLokfbWfDbuTFZoLxv2RZkWpDTu",
+      "totalStake": "21342816168219495",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 7,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 82680,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "14dcFGfWhzn32PWf6g5d6A6dDPUZdssEv2fCuouydd6Rc4Aq",
+      "totalStake": "21342535411817574",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 117240,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "12sNJAzECf7AUgz1Asc8iYTmoFZLy7prg88nuX5VASVZmjnq",
+      "totalStake": "21342315442086515",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 8,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 93860,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "16aThbzrsb2ohiLXJLqN8jLST6JgUPRi3BqyHxUW4yVHBQ44",
+      "totalStake": "21342100048589571",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 221,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 103780,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "128cG9CRYUL8XRzB8n53jjfb1iJ2FasrMdrTVHjKguqg5CPS",
+      "totalStake": "21341595602453986",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 5,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 107980,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "14YAS53q62dSfm2NSCJ9LT8ndJDX2P1eiP4jKwLkFE9pK1M2",
+      "totalStake": "21334745359899695",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 116920,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "15cfSaBcTxNr8rV59cbhdMNCRagFr3GE6B3zZRsCp4QHHKPu",
+      "totalStake": "21330130146546478",
+      "ownStake": "323491516391633",
+      "nominatorCount": 210,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 109600,
+      "incentiveWeight": "17489221",
+      "nominators": []
+    },
+    {
+      "address": "1993smt7Bs38ffB1sJS1nAMfVf93BXwY87i9etAa8RQBSWg",
+      "totalStake": "21329578822066254",
+      "ownStake": "300009229550933",
+      "nominatorCount": 28,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 98720,
+      "incentiveWeight": "17320574",
+      "nominators": []
+    },
+    {
+      "address": "16T1PyhmrBLFBhhwZ1humKtWAmKYi1H1t77tezwMiyqoGUZ9",
+      "totalStake": "21327537354138861",
+      "ownStake": "107720849969124",
+      "nominatorCount": 21,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 106140,
+      "incentiveWeight": "10378865",
+      "nominators": []
+    },
+    {
+      "address": "12gkhA8JEz8ywmVj1tsVafSp9C4saKzSofgMwBJcmFJAGUVX",
+      "totalStake": "21326856005429602",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 180,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 107900,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "14uXNEUx4xqgBafCtxvZMxDEgHdjUTcSXKQqFjHCGXoAY4Kn",
+      "totalStake": "21325900053105931",
+      "ownStake": "300009229550933",
+      "nominatorCount": 8,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 107140,
+      "incentiveWeight": "17320574",
+      "nominators": []
+    },
+    {
+      "address": "15dtaKTUYCL9X28kwzyhh1qfnstpdmRdPceDkLx2t71Nv4Li",
+      "totalStake": "21323209998209701",
+      "ownStake": "102635508890810",
+      "nominatorCount": 5,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 100100,
+      "incentiveWeight": "10130918",
+      "nominators": []
+    },
+    {
+      "address": "15whzQhGJ1YvcBd6CzsbTMcp2jfSGSRTZDgLKYXc6usrYgwp",
+      "totalStake": "21323160133937544",
+      "ownStake": "102302279745230",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 99140,
+      "incentiveWeight": "10114458",
+      "nominators": []
+    },
+    {
+      "address": "15xqebS2SmYSMxAsSQZGLEwrzwPDGbogzR5gfrDuwtvgRLD2",
+      "totalStake": "21322263258258415",
+      "ownStake": "103194630770269",
+      "nominatorCount": 6,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 115180,
+      "incentiveWeight": "10158475",
+      "nominators": []
+    },
+    {
+      "address": "12ZTDL5BPYrrPxLWZM2TEe3GckXm9rz86mDZSkRvWrXeJ3c1",
+      "totalStake": "21322133092461509",
+      "ownStake": "1000258078400791",
+      "nominatorCount": 17,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 114740,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "15tsaRbwLLBHst5chP1pVkQHc5n2JS4DcapFdhCnqJMZebda",
+      "totalStake": "21321929561377771",
+      "ownStake": "300010000000000",
+      "nominatorCount": 17,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 96780,
+      "incentiveWeight": "17320580",
+      "nominators": []
+    },
+    {
+      "address": "16P8RngFe9GwxJtFKdztyQ57Ltmga3ULnuuJh6tycKzabbpP",
+      "totalStake": "21321601181444482",
+      "ownStake": "102650640857412",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 108380,
+      "incentiveWeight": "10131665",
+      "nominators": []
+    },
+    {
+      "address": "1jeB5w8XyBADtgmVmwk2stWpTyfTVWEgLo85tF7gYVxnmSw",
+      "totalStake": "21321009131322397",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 152,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 104580,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "12L4a8t2RGou15GZDMu8Eokx4gXxQAim5MePgYjHeAeSmNHY",
+      "totalStake": "21319605969515632",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 10,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 92340,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "16k8HY8eS7VYwmHrmxQvDmRt4bXypAMfDT6bU8eMkkjRw5Tk",
+      "totalStake": "21319002321831905",
+      "ownStake": "300009229550933",
+      "nominatorCount": 10,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 93200,
+      "incentiveWeight": "17320574",
+      "nominators": []
+    },
+    {
+      "address": "15B1BwPX47eKsnm76AUx15mYCbV2GhurKnqcFwiEC9fx3pKB",
+      "totalStake": "21318841021613436",
+      "ownStake": "300009229550933",
+      "nominatorCount": 11,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 118360,
+      "incentiveWeight": "17320574",
+      "nominators": []
+    },
+    {
+      "address": "16CkEfNo9hQqzoCEV56PdkraRapjoNsppNyJoZ3YpzpgTzgP",
+      "totalStake": "21318439837896064",
+      "ownStake": "300009229550933",
+      "nominatorCount": 6,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 109440,
+      "incentiveWeight": "17320574",
+      "nominators": []
+    },
+    {
+      "address": "14MTdqp8fT5yt541RkvCMaj7aALnCXoEbm68T8Wuv3D18KJP",
+      "totalStake": "21318413205567382",
+      "ownStake": "300009229550933",
+      "nominatorCount": 8,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 109080,
+      "incentiveWeight": "17320574",
+      "nominators": []
+    },
+    {
+      "address": "12dwp8NPxAxmfUkWRCFHvuoCEgQwbTpotGVWaYtBGcV5DoKc",
+      "totalStake": "21318371540019312",
+      "ownStake": "300009229550933",
+      "nominatorCount": 9,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 110980,
+      "incentiveWeight": "17320574",
+      "nominators": []
+    },
+    {
+      "address": "15AiY4wFzW12e9w5YSryP7Crsb8DJnX7SGmrmpYLtL6SXsny",
+      "totalStake": "21318239712422842",
+      "ownStake": "300009229550933",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 106700,
+      "incentiveWeight": "17320574",
+      "nominators": []
+    },
+    {
+      "address": "13eQTsuduCgY2gmjgT7Si51aaDu97JS6UUjAXan1NNqfE51J",
+      "totalStake": "21318193696989633",
+      "ownStake": "300009229550933",
+      "nominatorCount": 4,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 99460,
+      "incentiveWeight": "17320574",
+      "nominators": []
+    },
+    {
+      "address": "13DmhM7edu9eRpZmTNVPsvDeccVaH59pxLUz4xUhQQ4nafV3",
+      "totalStake": "21317240296980298",
+      "ownStake": "300009229550933",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 108740,
+      "incentiveWeight": "17320574",
+      "nominators": []
+    },
+    {
+      "address": "158EYy8EmF3yT7nV4uBdP7fJtmCG49TqXFpamxHXEGQTGTT3",
+      "totalStake": "21317044818920210",
+      "ownStake": "300009229550933",
+      "nominatorCount": 5,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 106200,
+      "incentiveWeight": "17320574",
+      "nominators": []
+    },
+    {
+      "address": "13iWeBT4h5FtBAYkZBkoMmyzXv7PUrEMigtag1YQc4NhLwHs",
+      "totalStake": "21316834157473800",
+      "ownStake": "300009229550933",
+      "nominatorCount": 13,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 110720,
+      "incentiveWeight": "17320574",
+      "nominators": []
+    },
+    {
+      "address": "12hBW5Y4e1UxzquxRUstVDo4PKS3soe3BhzNLqzo4H7rJyFB",
+      "totalStake": "21316486788939929",
+      "ownStake": "300009229550933",
+      "nominatorCount": 7,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 111940,
+      "incentiveWeight": "17320574",
+      "nominators": []
+    },
+    {
+      "address": "12DsMGfoKUnB8jSSHVP4QLJetNesSeXg36m64DfbBYjRFEEB",
+      "totalStake": "21316305991240311",
+      "ownStake": "300009229550933",
+      "nominatorCount": 5,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 106380,
+      "incentiveWeight": "17320574",
+      "nominators": []
+    },
+    {
+      "address": "12pYX6iBjTYGxX2kRMy8Sgdxa6pL1pn72GG8Es79FE9MH5sA",
+      "totalStake": "21316298378389905",
+      "ownStake": "300009229550933",
+      "nominatorCount": 5,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 103440,
+      "incentiveWeight": "17320574",
+      "nominators": []
+    },
+    {
+      "address": "12VrKadF7gX1AfZmL7Ny4vU5CBPiZ3VBxkzF6doBMb7MaQXZ",
+      "totalStake": "21315825860232633",
+      "ownStake": "300009229550933",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 104660,
+      "incentiveWeight": "17320574",
+      "nominators": []
+    },
+    {
+      "address": "16LLBgPW338sbqCkxHpKGpZB9P9y7nnaMSZFodUhpb3bs1H3",
+      "totalStake": "21314593446861071",
+      "ownStake": "306900000000000",
+      "nominatorCount": 95,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 109560,
+      "incentiveWeight": "17370233",
+      "nominators": []
+    },
+    {
+      "address": "14m9Nv4di6HKwFoX3NHwChQmkZmXftKyJcqKYfafMCu2tVmW",
+      "totalStake": "21314259112052394",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 106660,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "15yWjJfhPwiBECjVezPTA42EFpcrxmRUjzPN6nf3azvZ5wDX",
+      "totalStake": "21314049834137309",
+      "ownStake": "301670000000000",
+      "nominatorCount": 874,
+      "pageCount": 2,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 111220,
+      "incentiveWeight": "17332556",
+      "nominators": []
+    },
+    {
+      "address": "18xmWVx2sRYSDEv2XDrPviDxkQft7A4gzxViGTQ4vTwQVcc",
+      "totalStake": "21313567641810476",
+      "ownStake": "101010000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 100300,
+      "incentiveWeight": "10050373",
+      "nominators": []
+    },
+    {
+      "address": "15MYgThgMfKf9Dz1TV1UC1RBiA8xDNYoGbKkkvXNtah8yACC",
+      "totalStake": "21313357853903167",
+      "ownStake": "101010000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 114580,
+      "incentiveWeight": "10050373",
+      "nominators": []
+    },
+    {
+      "address": "13VKHPMcWj9Lpu9sBd6ZpxHW45kBSuM6aPCgpCZqUS8jZ5Ea",
+      "totalStake": "21313324503608815",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 8,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 110420,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "16d9PJvEJYydbkvhz5GawZZFqR4trJanWv6Kq2Eq92Pmw3Ri",
+      "totalStake": "21309369478528775",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 14,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 97380,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "1zurWXfmErC3hpcrJt32wUD6VyWzDfdGDrmgaoGioY5euwo",
+      "totalStake": "21309296362299879",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 7,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 110240,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "13g3qpjcv4yuCEnqn7VFKbeq4LZ8qNMvNTJcfsaC4Dgms2tH",
+      "totalStake": "21307768458835794",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 7,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 101360,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "15QbBVsKoTnshpY7tvntziYYSTD2FyUR15xPiMdpkpJDUygh",
+      "totalStake": "21307732835726543",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 178,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 98240,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "15kb76J3G8QvtoYKZdWyvPC12MzewsMYYneYT7E6SM2R3oTB",
+      "totalStake": "21307298375463788",
+      "ownStake": "100010000000000",
+      "nominatorCount": 52,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 106160,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "1KQS1Tsk9oKrTJ6u5vJs7bF3Zh8JqceZSuUkaAdJ1DZxoPN",
+      "totalStake": "21305574844523104",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 22,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 104660,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "14YEkQjfqQqWy8ckNsgbH4CiwTLMKEMgzYPSfgBRNocwDigB",
+      "totalStake": "21299508100851876",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 10,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 101460,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "12wtfs4UfodYT1Y6y8NQsQaduLSJbhz7oaNt1F6gTLFHD1y5",
+      "totalStake": "21298500847475790",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 243,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 106360,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "14ghKTz5mjZPgGYvgVC9VnFw1HYZmmsnYvSSHFgFTJfMvwQS",
+      "totalStake": "21298344692259248",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 343,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 114660,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "12ErBetb4FWp3992tXET1GtHrTW3TdhUXsnQd5zDuF9WaxYV",
+      "totalStake": "21287977886234085",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 23,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 108580,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "14DvQhUDWVABBzqD3jEK3VHHRZ1UbKDGCExf7LYNJLQd8CGd",
+      "totalStake": "21287433297558764",
+      "ownStake": "1000030001808122",
+      "nominatorCount": 10,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 116320,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "16MTPYUDqLaCMErgvbTu6WehcUFKiocUWUDFN1Jdpeo5nED4",
+      "totalStake": "21282733816311098",
+      "ownStake": "895180000000000",
+      "nominatorCount": 25,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 99480,
+      "incentiveWeight": "21184782",
+      "nominators": []
+    },
+    {
+      "address": "16Q2PH4woP6gCE4LzgWtmwTGzxrrkxSsz5bDnXQnEpdabxf4",
+      "totalStake": "21280067037437470",
+      "ownStake": "100010000000000",
+      "nominatorCount": 20,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 93860,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "13wxjPuajyJrHcBabsgoD7oqL1mJhFVWjeXFxEvMbSBY9xn9",
+      "totalStake": "21279966989402399",
+      "ownStake": "100010000000000",
+      "nominatorCount": 9,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 110260,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "114SUbKCXjmb9czpWTtS3JANSmNRwVa4mmsMrWYpRG1kDH5",
+      "totalStake": "21279864761705834",
+      "ownStake": "100010000000000",
+      "nominatorCount": 207,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 107920,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "15DrUZpBdedSxGwTRG6k35kkJezho54PA837eJ45d6j6fTkT",
+      "totalStake": "21279732469716661",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 8,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 107200,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "14GWWeZzMYkR7bwyeBvq7c44nJr4ncEodM4fAJX89ZSAHLw3",
+      "totalStake": "21279029884380750",
+      "ownStake": "100010000000000",
+      "nominatorCount": 11,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 123600,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "1v7QwYLMaABh7eyFKN9PHbKquAyPt6PtcYZZWvf12KV5pMk",
+      "totalStake": "21279008361329002",
+      "ownStake": "100010000000000",
+      "nominatorCount": 26,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 102520,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "16FRYg2zE5cgrkKQmJhU9YJRT7Uquqxfz6hmp6GnqgdcBv16",
+      "totalStake": "21278624883390419",
+      "ownStake": "100010000000000",
+      "nominatorCount": 49,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 98140,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "1ZKHNRib33noQn1FpjFsPCHuVYUfci5TXy4Lif1FcUUwZe6",
+      "totalStake": "21278136358731658",
+      "ownStake": "100010000000000",
+      "nominatorCount": 33,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 112060,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "16A9nLc3SXvbv7x1NUGL9zWjitQ27JWmKoc6yrUYhMsF8tGC",
+      "totalStake": "21276503526082519",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 20,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 98740,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "15XvGmoR6NqAPoV86yDGMDkvU8PCtYGJoywGq1AFcwF6Y2qy",
+      "totalStake": "21276480425183556",
+      "ownStake": "100010000000000",
+      "nominatorCount": 104,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 99640,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "15UveirdTG15rzBJyeLMtNUjsMKPJz8WnbUw4R17Q8KbCXAE",
+      "totalStake": "21276261742510550",
+      "ownStake": "101010000000000",
+      "nominatorCount": 9,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 102540,
+      "incentiveWeight": "10050373",
+      "nominators": []
+    },
+    {
+      "address": "1CZdvokFgBMfU2Fjv2tE9HCbjq3tNbTgpW4bXKVciAN53NH",
+      "totalStake": "21275945545298468",
+      "ownStake": "101010000000000",
+      "nominatorCount": 21,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 97420,
+      "incentiveWeight": "10050373",
+      "nominators": []
+    },
+    {
+      "address": "12771k5UXewvK7FXd1RpPHxvFiCG4GQCrxRmXWN5tAAwDQoi",
+      "totalStake": "21275876373635823",
+      "ownStake": "100010000000000",
+      "nominatorCount": 8,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 102760,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "14rMkNfbNVjJqnBSmAbrALZnSrrnmL6ahr5nehbKFcnuDHyb",
+      "totalStake": "21275821220466023",
+      "ownStake": "101010000000000",
+      "nominatorCount": 9,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 97840,
+      "incentiveWeight": "10050373",
+      "nominators": []
+    },
+    {
+      "address": "13VUefWScvmVkPFgNcup5XMpRy4ez9LMtCTi1kRhWpy5AiZk",
+      "totalStake": "21275642393607161",
+      "ownStake": "101010000000000",
+      "nominatorCount": 8,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 99680,
+      "incentiveWeight": "10050373",
+      "nominators": []
+    },
+    {
+      "address": "1561LhDTKVRFYGhS2FFZaemYKvSwHKPWsMvjrY15ZczS9dRk",
+      "totalStake": "21275208161553273",
+      "ownStake": "101010000000000",
+      "nominatorCount": 10,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 99880,
+      "incentiveWeight": "10050373",
+      "nominators": []
+    },
+    {
+      "address": "139QeschFEpjMJECamzcMtAWewV7VsvbaRXMUbzN5yARfHCe",
+      "totalStake": "21275188565658963",
+      "ownStake": "101010000000000",
+      "nominatorCount": 10,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 101160,
+      "incentiveWeight": "10050373",
+      "nominators": []
+    },
+    {
+      "address": "15p4wTCaY2tggjfHc62FGmXr9wuLgmK5PnZW1kWKhsqKm88H",
+      "totalStake": "21274267124692728",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 27,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 106980,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "1RhqvtG4SS6ooc3JELk8kpTaDiLP9f92jdyR5p5efPWVsx1",
+      "totalStake": "21264490554530965",
+      "ownStake": "300010000000000",
+      "nominatorCount": 117,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 100860,
+      "incentiveWeight": "17320580",
+      "nominators": []
+    },
+    {
+      "address": "12YFWxpS32wTZq4HcH28HMR5atkGhxzfD7aNjhTCu5Vyz9J9",
+      "totalStake": "21261630601812646",
+      "ownStake": "300010000000000",
+      "nominatorCount": 63,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 109780,
+      "incentiveWeight": "17320580",
+      "nominators": []
+    },
+    {
+      "address": "12doSHUJN1P6HL9zj96Bh2ZwVBXH7NcCi78caVtte8aQWGHz",
+      "totalStake": "21261345727492158",
+      "ownStake": "300010000000000",
+      "nominatorCount": 24,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 107600,
+      "incentiveWeight": "17320580",
+      "nominators": []
+    },
+    {
+      "address": "169HbJt4tmRTs2c6FutVzKBPxA3tHXJVgPQVX2m9RcKmSo4o",
+      "totalStake": "21258418694894204",
+      "ownStake": "999997892700000",
+      "nominatorCount": 14,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 112840,
+      "incentiveWeight": "21794482",
+      "nominators": []
+    },
+    {
+      "address": "16kzYodFWy43sVGFKGnpDK8T3P8F9NhyMKqWNFfeFVN4XT9K",
+      "totalStake": "21258080429416002",
+      "ownStake": "300010000000000",
+      "nominatorCount": 126,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 106940,
+      "incentiveWeight": "17320580",
+      "nominators": []
+    },
+    {
+      "address": "1pgwsmkn8Kp1jcYLCmW3zAsMiFRhoQC74oG7QZ67ZarQY1d",
+      "totalStake": "21257302173539065",
+      "ownStake": "100000000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 103160,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "15x21oPqRLeVakTN3grGB82HZ92ELqbnzE9W2wc3CHRreefB",
+      "totalStake": "21257296721962593",
+      "ownStake": "1000030000000000",
+      "nominatorCount": 21,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 101440,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "136XNPcfuKAH7Wmdj4WzvRybk3PuWEHx28hCTDpJ1cMrVQqx",
+      "totalStake": "21254159174075327",
+      "ownStake": "100000000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 99100,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "13sqHYjrcZBqXa2yLhBhQ8SMPpWGW8X41BRXRfbyUUHDH6h6",
+      "totalStake": "21253964635516271",
+      "ownStake": "100000000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 87840,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "13X2spRVc5AjuR94QwKnLMABjSCTq4PvLDjLh8YjWXpvW22D",
+      "totalStake": "21253443745855817",
+      "ownStake": "100000000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 97220,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "1541mJaPTSYKBAZMLwV4Fxr5pUFdTQgw9jZV3MNv1uGWysXF",
+      "totalStake": "21253306900522361",
+      "ownStake": "100000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 103880,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "14kiXkTbPc6BLi2o3vrtvKJdbHB6uT4eowBZonpJrGGpYDay",
+      "totalStake": "21253197969119249",
+      "ownStake": "100000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 100360,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "1F1aBHWBfsw1vAEgcb6sV8rWSWcMzr243Z7zbqkQNJzh3rP",
+      "totalStake": "21253188025240499",
+      "ownStake": "100000000000000",
+      "nominatorCount": 6,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 99880,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "14rZa1R4XooyxEZmyPgxpdDpngN9MmPt6SKSzCAGLd3gqyEB",
+      "totalStake": "21253169714421108",
+      "ownStake": "100000000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 100780,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "16hwNF88h7VroduJhUGBLYrAcxEEGBb9hCCwWyNDf4z16Jdq",
+      "totalStake": "21252924447074963",
+      "ownStake": "100000000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 100140,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "12CJY8ix8CvBbN6Y5Kd2YY3yPRoDmX2AVWpwFYCk7wPMBcWk",
+      "totalStake": "21252745987675312",
+      "ownStake": "100000000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 98480,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "1TXSz47QpVurhj3zS5NpQukYUzHNdYvZcHnxHmwyYWw2fsQ",
+      "totalStake": "21252494824426736",
+      "ownStake": "100000000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 96800,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "15qtTjVnfFs1DqAbUJBX4N74k7mAbXiPwww8qiWFXbpUoB4y",
+      "totalStake": "21237144682246111",
+      "ownStake": "300010000000000",
+      "nominatorCount": 5,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 105360,
+      "incentiveWeight": "17320580",
+      "nominators": []
+    },
+    {
+      "address": "15wD8upZxRZijKkF7JZDdaaFXuRZJhFyYpFQC5j6FaZL5Pza",
+      "totalStake": "21235420516035364",
+      "ownStake": "300010000000000",
+      "nominatorCount": 4,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 107300,
+      "incentiveWeight": "17320580",
+      "nominators": []
+    },
+    {
+      "address": "16iPkhcq851iaeuP8rZyN1oejneBGtSeQCbhyGMwkiwm7dBX",
+      "totalStake": "21235012499080907",
+      "ownStake": "300010000000000",
+      "nominatorCount": 28,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 114880,
+      "incentiveWeight": "17320580",
+      "nominators": []
+    },
+    {
+      "address": "16fcR1ercimd6qyBVQyXTTjtWL1kosTS1myiSuVf7kxutxvg",
+      "totalStake": "21234943500333115",
+      "ownStake": "300010000000000",
+      "nominatorCount": 76,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 97440,
+      "incentiveWeight": "17320580",
+      "nominators": []
+    },
+    {
+      "address": "16M3oPL7NAsaDyumZs84XmjhYRPLKA8jbVN8N4FNECZ1KSKy",
+      "totalStake": "21234818595379806",
+      "ownStake": "300010000000000",
+      "nominatorCount": 4,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 99480,
+      "incentiveWeight": "17320580",
+      "nominators": []
+    },
+    {
+      "address": "12HC5RsJcPRNhemZ1dixD2f4MWCQUFzem6YDNNrqS9jz9off",
+      "totalStake": "21234720518627095",
+      "ownStake": "300010000000000",
+      "nominatorCount": 11,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 111620,
+      "incentiveWeight": "17320580",
+      "nominators": []
+    },
+    {
+      "address": "1vP68Adjn7JW7brJJc89V7R4hAXPtJr3FzKuJF1qm6uyzWt",
+      "totalStake": "21234514259711138",
+      "ownStake": "300010000000000",
+      "nominatorCount": 7,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 96420,
+      "incentiveWeight": "17320580",
+      "nominators": []
+    },
+    {
+      "address": "1KfeQgNt2h9mxB9eHqkr7rWrXjP3qPoZdnS65GYyyp99C8d",
+      "totalStake": "21234331955392176",
+      "ownStake": "300010000000000",
+      "nominatorCount": 35,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 93340,
+      "incentiveWeight": "17320580",
+      "nominators": []
+    },
+    {
+      "address": "1QmHs5E9zGeJ2iGZMYoBdYKvNLfF316WGi7GvGtSruUJzW9",
+      "totalStake": "21234293229343634",
+      "ownStake": "300010000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 103360,
+      "incentiveWeight": "17320580",
+      "nominators": []
+    },
+    {
+      "address": "15twfAkh6TKdNpE7kNgxcQSRYtSpt3QpgjxmR6HKHFGs6Yrz",
+      "totalStake": "21233917495331468",
+      "ownStake": "300010000000000",
+      "nominatorCount": 87,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 105120,
+      "incentiveWeight": "17320580",
+      "nominators": []
+    },
+    {
+      "address": "1y3bTaJiiTbyp8run4WG7XKrqZC7Zxw1AZVAeyNXj48ybhW",
+      "totalStake": "21233858783886612",
+      "ownStake": "300010000000000",
+      "nominatorCount": 15,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 95640,
+      "incentiveWeight": "17320580",
+      "nominators": []
+    },
+    {
+      "address": "14n5i5XTAoojKwk6He2bwLCxSEGGDLiN25dzRaga38TyAQuj",
+      "totalStake": "21042016998551373",
+      "ownStake": "100000000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 113880,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "18FGJWgVZeaLJ3WMBAqUEv2oLwVANcgcYKqqTGc1WxC8tbp",
+      "totalStake": "21024322614355961",
+      "ownStake": "100000000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 106900,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "15wSJy7n5xQ4VPn7W53FR4ponLyLVvmgk4W2KwjusNNGKpcn",
+      "totalStake": "21024195056651174",
+      "ownStake": "100000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 104560,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "12v7nfV7c8ZCywdLFTsHmf9ha89h7BeE4PSyvH8TkAnMp7qp",
+      "totalStake": "21023522533083048",
+      "ownStake": "100000000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 101380,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "14JWAYK28xDQzyLm9CsE9vaC8JhQYpqGZJ7aamc6EsEfQFan",
+      "totalStake": "21022473222376498",
+      "ownStake": "100000000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 103400,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "1PtG5bNvjLWo2R85R8hevVZE99qtGCh8M324GoUcDP88p3o",
+      "totalStake": "21021572746749429",
+      "ownStake": "100000000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 110220,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "1HNsJJmREFbcTG8ER9qqaZfxjahE6XuYMwk74HJqLdVGupG",
+      "totalStake": "21021516904396239",
+      "ownStake": "100000000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 107940,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "13xHANrtjtrKXJFYSyhEDdCXq7dzVqUnbxscHZ15he1NM3ia",
+      "totalStake": "21021037652936020",
+      "ownStake": "100000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 104860,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "13CGYH6gGjW3poZfiWFy6BDMKQrcuWnwahAPXGFe9hFUDhCz",
+      "totalStake": "21020154710898720",
+      "ownStake": "100000000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 111780,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "12zZNT88M5gie3i2R9FhKSX5twz2u3tLn5XWJCmTtqJX5vJ1",
+      "totalStake": "21019381496772718",
+      "ownStake": "100000000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 104380,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "16eKWFs1oJKACm22iG841AW5LfyF9KnuR38KhMntmmgDcsBL",
+      "totalStake": "21018522640940593",
+      "ownStake": "100000000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 103280,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "13PuVpGRzqL9bRSF2Q6FZTARL5ijZLw7LjfGMhq5FL4dBzK9",
+      "totalStake": "21017673217697199",
+      "ownStake": "100000000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 110220,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "1HzYEEfo4eJawHptX4E7E1ZxHhcGG7tPAp4LohhR8cNFzan",
+      "totalStake": "21017635072047028",
+      "ownStake": "100000000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 106240,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "14iJddKHxfLAtEyyXjfPjZVZvFaQKCyyCYUHbHugQVNrHnHG",
+      "totalStake": "21016905001265035",
+      "ownStake": "100000000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 104760,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "14aUvrstBWc9pgR6vinckzgMCs4a52JpnrT3xfYniLrfsG8a",
+      "totalStake": "21016778078281873",
+      "ownStake": "100000000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 105040,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "13ByNtXmmBykZCoK15ytF8ngyQ3HbzUkSH1YuRRU8KVuA48F",
+      "totalStake": "21016592280837687",
+      "ownStake": "100000000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 106420,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "13VHQT3qAwkcTu7rNffhfZWiPX6tcr2xLeFKW2FmtYDAHE64",
+      "totalStake": "21016516900370826",
+      "ownStake": "100000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 96100,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "1j2JoyRCZZvgWFm7SjCQocS7oMfW5UNEAMDmHRNDCM7BnSW",
+      "totalStake": "21016299781572073",
+      "ownStake": "100000000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 94660,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "13pyTTowW1FnafPJ5qbcrC7JieHupb453JvdLQTNAdrvFmdN",
+      "totalStake": "21016212239523625",
+      "ownStake": "100000000000000",
+      "nominatorCount": 3,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 110300,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "16W1eM1JXW21gRSFQH4JZ9AfTjzKUCJtvc3X7yF5D8DzMcJH",
+      "totalStake": "21016174462053748",
+      "ownStake": "100000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 110780,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "15PnJxSria3Ekcz9f8kKhgPW1qjev3vinjLPFwjunEakyRqk",
+      "totalStake": "21015786015174818",
+      "ownStake": "100000000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 112100,
+      "incentiveWeight": "10000000",
+      "nominators": []
+    },
+    {
+      "address": "13UTYdkahqVXaYqu2XSZXeNwQfV1WvQPc5quVYURvoiytvmo",
+      "totalStake": "20959072126780439",
+      "ownStake": "500450000000000",
+      "nominatorCount": 9,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 107080,
+      "incentiveWeight": "18711293",
+      "nominators": []
+    },
+    {
+      "address": "1Uaz9qt5WibJMrrYrdwzP3P1iyrkzpc98BqmMSkFq9nukFq",
+      "totalStake": "20959006637922751",
+      "ownStake": "500450000000000",
+      "nominatorCount": 7,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 110160,
+      "incentiveWeight": "18711293",
+      "nominators": []
+    },
+    {
+      "address": "13KjPcZCmw8wX1fsbYP5NTueXRhye6y9xRbjS38oyaQyAfBP",
+      "totalStake": "20958950601312524",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 12,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 102120,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "151qdchzKaSY4Rt1tq1LzobYBFKi2grQ8uJjn1JocQQLn5iT",
+      "totalStake": "20958931706858678",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 17,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 92940,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "16esK8HiRzRW94KcdcRkPkAwMSvsCbLRjYpXCyLH2CzgD1C8",
+      "totalStake": "20958898455453618",
+      "ownStake": "500450000000000",
+      "nominatorCount": 28,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 107280,
+      "incentiveWeight": "18711293",
+      "nominators": []
+    },
+    {
+      "address": "14ZgBApJN1qeMExdB8HjAgZqYFc7nXhNexrt6Bxdd2nxXHwZ",
+      "totalStake": "20958888145030701",
+      "ownStake": "900000000000000",
+      "nominatorCount": 15,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 87500,
+      "incentiveWeight": "21213203",
+      "nominators": []
+    },
+    {
+      "address": "13x66cRVMcWf8ALGvzvBRBnkLgm9fe4HX2BrsW7HpmcRKytM",
+      "totalStake": "20958817145534715",
+      "ownStake": "500450000000000",
+      "nominatorCount": 11,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 99020,
+      "incentiveWeight": "18711293",
+      "nominators": []
+    },
+    {
+      "address": "17MmjQNLiwbNrbJR8bJaMbtU1zRHVrWLyLbRk6ngahroocW",
+      "totalStake": "20958538623728339",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 9,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 106700,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "13X1JUSNrZwwR12j8StPWrzT5swBM5hB86dooo9GK5UHVxuu",
+      "totalStake": "20806404811256066",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 104260,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "12y5Um8qeGRMjzkWYMyXEchqxMKMHE6TFKDVTzUAbxg5NR3e",
+      "totalStake": "20803987195020777",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 98840,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "14qKHqEy3RHwW8bSAThfjt36aBMizHNPBXopE2fzCZt9Y2Lp",
+      "totalStake": "20803074007019150",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 102300,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "16CHpvTPc1iJ6HwGRYPxjVptzoKhtDpJDg3VPVePx3wL26vB",
+      "totalStake": "20803074007019150",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 110380,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "128wGjjRERkG22fxv2zcCYpdd4hfcvkpfvPvViDS66hyVG36",
+      "totalStake": "20802801493333350",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 101720,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "13AcEJZLJCCCHqDMcSZuxzuVqrsNGffSFe7axf5ciN4RkYLS",
+      "totalStake": "20802801493333350",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 110460,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "12NLGZzTnMp3uEnj7dGrNkwZ1JaLS8zX5q5kEE4eB8ybZji3",
+      "totalStake": "20802801493333350",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 112520,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "1ruG9prJoMJyLSZsoAVpy1g3bEz7qwqcFAtygnzmZSYJDTQ",
+      "totalStake": "20802728159061303",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 118120,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "13v9fgfinubvqZCMPaPMJXBAjftwvLa1c4g3474Y9VH26iAZ",
+      "totalStake": "20802728159061303",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 102440,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "1pbSYy9bCUvydNr9Rcyti8TcEH9NXE44Cs8hUsM96xKB6ts",
+      "totalStake": "20802728159061303",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 94220,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "14Tx55srzt7iCKJFpXhjfFsKJ72ZKc1oAWQiLxhpEGWgPKkt",
+      "totalStake": "20802710673791263",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 107620,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "1SPmDdpHotxYs9qZH5MVqV4dgpZ5JzrMqDxUrS9ovMZ1zzW",
+      "totalStake": "20802710673791263",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 108000,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "15aMZBJvd2nJp6puJeV88Xx6VUw6vSVtNUcTkPT78Q6Y9ffP",
+      "totalStake": "20802710673791262",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 104360,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "12wuJnFomh7kKS5cLqq1B1FMjRVNrBML61BXo27KXdBcr5AH",
+      "totalStake": "20802635996545609",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 2,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 102160,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "1Luq8Z8JeHSfzKAFAPmchscLdWYSLfkB9qnMJofjtAMhhcW",
+      "totalStake": "20802614006601441",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 101940,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "13PUHBA71RvFDRtH9bz8H9XjsES4dgAqDsD9dZT7eUVJnt2C",
+      "totalStake": "20802614006601440",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 102920,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "1MVxLjpoUYQmgoeSUP7kVo5NY8oJFaCs1TuShdNhuhRmxeU",
+      "totalStake": "20802553471446981",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 107780,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "13Dnj8xDPGkrhKd6XB47C1C4Gikobo7GU6ShrmhgTT2PEgU",
+      "totalStake": "20802553471446981",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 113360,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "13TcA6VmfBHW2wyejXeV5NW2ixEjfudPAJcxKBLLXAGHx15",
+      "totalStake": "20802553471446981",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 103920,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "12jehwPA6cmQYQCjz5sAZNCFUgiwUp8GuqpRYfPmpQiCzCC2",
+      "totalStake": "20802547162890059",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 106560,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "11gLnss4sL6gW8dRAUSpps5YasdUXeEBCb12JpaaynzZPhh",
+      "totalStake": "20802547162890059",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 103180,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "13XuL3Bt1GMLsxsYByjDxR9cyBG43Az2qtTCrRaWKsBnZpqa",
+      "totalStake": "20802547162890058",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 116320,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "1zxzGHiT4f6v7n444qVbFC3XddjMfDv9QcMPkaxFHJ6J52L",
+      "totalStake": "20802214006601441",
+      "ownStake": "999600000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 109580,
+      "incentiveWeight": "21792200",
+      "nominators": []
+    },
+    {
+      "address": "16jXPr8P5SYEf5s9zmbE91hXv6BzdmeWwdqnJyzEvj6qp6Za",
+      "totalStake": "20801592826250017",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 112360,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "15PWctZavL6NF3TdneAPpCSrPEcevGT6fiWjY6fWtGDJaK2d",
+      "totalStake": "20801519496453940",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 110960,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "15uaPHZykn6oGxYsgwsFd1ijFYEhjEBLWtMzYKaweBazNB4F",
+      "totalStake": "20801502012251114",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 103960,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "16Yty369M6GMctXndbJH6t32KGPE2hz9GvGk5uEBJ9e5zFai",
+      "totalStake": "20801405350961389",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 112800,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "12y3weGJdy4Acym4qjBwuFVaUegNsf61sUWYQjahu4PvGjPH",
+      "totalStake": "20801344819501703",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 108080,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "14YpwsGLNmQnKcVANre1ih1WueEuo489f39Yu58SpLEymSqf",
+      "totalStake": "20801338511329824",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 95800,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "13n3tWbvGoEGssVsdLP9JKcM3QAT3xfc8Xe9V1bfYNLMTNa9",
+      "totalStake": "20801018525978485",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 98200,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "1afJZTC93WLb5BaqaKJ6yScHUypiD2VTht9tQUmS2SupzY3",
+      "totalStake": "20801018525978485",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 102660,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "12QWrFdqLisgPY39kTh2udLULLieh53MNBtjX8xkG4uofpm",
+      "totalStake": "20800302128633555",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 98900,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "12JUGHmDKvPGTspkdFrW2acGjD6ynXBrY1XRh61azCfMqPGQ",
+      "totalStake": "20800302128633555",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 106360,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "14wayWS1eGtw2ZkSfUaHcbPjjMRb7EEM251pRMm7a1BZQ9t8",
+      "totalStake": "20800302128633554",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 108820,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "14izXdNZazYTkeRJ13t64xbNE3zUzdaivetbLGqKD9Stts91",
+      "totalStake": "20800238775338258",
+      "ownStake": "1000020000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 109820,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "15xUicu2eiLX7ctHEGMP9opfL8E43vpU7vfoL4Qvi4h5a8FA",
+      "totalStake": "20799093614099336",
+      "ownStake": "1000000000000000",
+      "nominatorCount": 1,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": true,
+      "rewardPoints": 99700,
+      "incentiveWeight": "21794494",
+      "nominators": []
+    },
+    {
+      "address": "139J8svWogi6Xbn4rfYnCBCwh7CQj6hRxmSaZQMhTGsB81s1",
+      "totalStake": "20455046567298068",
+      "ownStake": "100010000000000",
+      "nominatorCount": 111,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 106020,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "15dgDz26NH8tDzKBX8qpN6bsDfDUsZxjxynwWfivR9MdqR39",
+      "totalStake": "20455046529287943",
+      "ownStake": "100010000000000",
+      "nominatorCount": 54,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 100180,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "14ices1G5qTmqhMfDVBECh4jotNDGTLu8fhE9YktWT3cLF2F",
+      "totalStake": "20455023613176760",
+      "ownStake": "100010000000000",
+      "nominatorCount": 219,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 95160,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "13GFUpQkNonsMMiBuYK4pqGUkwnE5AojvtigR95ahiimMaBb",
+      "totalStake": "20454934766637275",
+      "ownStake": "100010000000000",
+      "nominatorCount": 73,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 105000,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "14aD1tQavhRi9eB6SZ2JNoTFiW1RpGtavFANwrfQnT1B7t6D",
+      "totalStake": "20454913243757728",
+      "ownStake": "100010000000000",
+      "nominatorCount": 23,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 100100,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "13N7R5rP3gtz3W4uDEQBVddXf5HE9V3CsAibuxUjCr6UWjwA",
+      "totalStake": "20454821359025050",
+      "ownStake": "100010000000000",
+      "nominatorCount": 70,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 107140,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "15XY7oJ99hVscy5jS3zUh5M3H6sxfccovyTVCPt15DuXCRAF",
+      "totalStake": "20454679723750179",
+      "ownStake": "100010000000000",
+      "nominatorCount": 79,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 104140,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "14yrHPbyTy4ffNqaJJTUx1tqPdW3jJ9m48q7gGymyhVcmJDL",
+      "totalStake": "20454679707329963",
+      "ownStake": "100010000000000",
+      "nominatorCount": 190,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 108100,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "15cow6Uoq1KtBvyvRetuX52M1DepVpfVmc8qrpqCWH9grHdq",
+      "totalStake": "20454515154518848",
+      "ownStake": "100010000000000",
+      "nominatorCount": 20,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 99340,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "1LHerbBSF71DqonH3p696atmCUwmFQZg2e9aYuvF2xEvRBY",
+      "totalStake": "20454446635804350",
+      "ownStake": "100010000000000",
+      "nominatorCount": 247,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 105960,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "1LYntFV9oAfZmL67X13R1vSaK39fqt2eqxXYziG2ud9QyRF",
+      "totalStake": "20454382837345641",
+      "ownStake": "100010000000000",
+      "nominatorCount": 49,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 112600,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "13uQdzA626HSrxcc5U9vAXczf1vAKu62zAdEuwtPhH2qVE93",
+      "totalStake": "20454338885419085",
+      "ownStake": "100010000000000",
+      "nominatorCount": 95,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 103780,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    },
+    {
+      "address": "13nC3EKcPEgZGBRgeXR4JyGEf6j5yLsC5PFPvUPuu2Pamovj",
+      "totalStake": "20453752086821015",
+      "ownStake": "100010000000000",
+      "nominatorCount": 53,
+      "pageCount": 1,
+      "commission": {
+        "raw": 0,
+        "fraction": 0
+      },
+      "blocked": false,
+      "rewardPoints": 115960,
+      "incentiveWeight": "10000499",
+      "nominators": []
+    }
+  ],
+  "health": {
+    "boundary": {
+      "block": 23544502,
+      "hash": "0x1d84ba6d36a41cdbca2d5d418f036ee737da5599c44446d57c71c22006724b51",
+      "offset": 10,
+      "balanceBlock": 23544492,
+      "balanceHash": "0x6b3859370ef6603a3488ab52eb4b2a6337bdb81d716151ecb92c3079d9c06a18",
+      "observedEra": 2363
+    },
+    "electionRound": 383,
+    "minimumScore": {
+      "minimalStake": "5000000000000000",
+      "sumStake": "5655838551978860651",
+      "sumStakeSquared": "187148285683372481445131595645808873"
+    },
+    "queuedSolutionScore": null,
+    "nominatorCount": 28024,
+    "validatorCount": 675,
+    "minimumActiveStake": "1718319269153",
+    "minNominatorBond": "2500000000000",
+    "minValidatorBond": "100000000000000",
+    "unbonding": {
+      "ledgerCount": 12461,
+      "chunkCount": 12766,
+      "totalValue": "177657482865519255"
+    },
+    "allValidatorOwnStakes": [
+      "209999999928447",
+      "300009229550933",
+      "1000000000000000",
+      "240743246905249",
+      "1000000000000000",
+      "130333658514837",
+      "300009229550933",
+      "1000000000000000",
+      "108087772830055",
+      "1000000000000000",
+      "1000000000000000",
+      "200000000000000",
+      "300010000000000",
+      "10010000000",
+      "100010000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "100010000000000",
+      "100165330496456",
+      "100010000000000",
+      "0",
+      "210000000000000",
+      "100010000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "100010000000000",
+      "200000000000000",
+      "100010000000000",
+      "200161333675490",
+      "100010000000000",
+      "988465000000000",
+      "500450000000000",
+      "1000030000000000",
+      "1000000000000000",
+      "300016723682262",
+      "300009229550933",
+      "100010000000000",
+      "300000000559578",
+      "1000000000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "100777739811117",
+      "1000030000000000",
+      "100010000000000",
+      "500450000000000",
+      "1000030000000000",
+      "300009229550933",
+      "100010000000000",
+      "300020796018039",
+      "0",
+      "500450000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "1000030000000000",
+      "209999999928447",
+      "262166526487503",
+      "100000000000000",
+      "200000000000000",
+      "100010000000000",
+      "206150178093219",
+      "209999999928447",
+      "100000000000000",
+      "300000000000000",
+      "300000000000000",
+      "210000000000000",
+      "300009229550933",
+      "132439944771101",
+      "100000000000000",
+      "100000000000000",
+      "1000000000000000",
+      "209999999928447",
+      "100010000000000",
+      "1000030000000000",
+      "1000000000000000",
+      "100000000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "110187305285636",
+      "1000000000000000",
+      "300000977575344",
+      "1000030000000000",
+      "300010000000000",
+      "100010000000000",
+      "999600000000000",
+      "259563385640860",
+      "100000000000000",
+      "1000000000000000",
+      "205269718802559",
+      "1000000000000000",
+      "210000000000000",
+      "102282518030816",
+      "1000030000000000",
+      "107810511545839",
+      "1000000000000000",
+      "102304295218098",
+      "1000258078400791",
+      "102635508890810",
+      "0",
+      "100010000000000",
+      "1000030000000000",
+      "1000000000000000",
+      "103345992596760",
+      "1000000000000000",
+      "101010000000000",
+      "100000000000000",
+      "1000000000000000",
+      "209999999928447",
+      "108081533588538",
+      "102593107737386",
+      "0",
+      "0",
+      "210000000000000",
+      "102805769457691",
+      "0",
+      "100000000000000",
+      "500450000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "103301131675491",
+      "100200000000000",
+      "1000000000000000",
+      "300009229550933",
+      "1000000000000000",
+      "100000000000000",
+      "100000000000000",
+      "100010000000000",
+      "100000000000000",
+      "500450000000000",
+      "300009229550933",
+      "100000000000000",
+      "205740438021286",
+      "100000000000000",
+      "209999999928447",
+      "215985152274240",
+      "100010000000000",
+      "100000000000000",
+      "1000000000000000",
+      "100010000000000",
+      "500450000000000",
+      "1000020000000000",
+      "0",
+      "300009229550933",
+      "1000000000000000",
+      "1000000000000000",
+      "1000030000000000",
+      "205789227183380",
+      "101010000000000",
+      "300009229550933",
+      "100000000000000",
+      "100010000000000",
+      "1000030000000000",
+      "100010000000000",
+      "100000000000000",
+      "210000000000000",
+      "209999999928447",
+      "1000010000000000",
+      "102036623563716",
+      "100000000000000",
+      "0",
+      "100010000000000",
+      "1000000000000000",
+      "100010000000000",
+      "108019406695048",
+      "103312425854174",
+      "300009229550933",
+      "1000000000000000",
+      "107922209386229",
+      "100000000000000",
+      "1000000000000000",
+      "209999999928447",
+      "100010000000000",
+      "999600000000000",
+      "201120000728520",
+      "200000000000000",
+      "100010000000000",
+      "209426277274059",
+      "102119474195990",
+      "100000000000000",
+      "1000000000000000",
+      "101010000000000",
+      "1000030000000000",
+      "100010000000000",
+      "170001747321177",
+      "300009229550933",
+      "103025361215714",
+      "200163437629760",
+      "1000000000000000",
+      "107953725684278",
+      "100010000000000",
+      "100005572354498",
+      "104335745686917",
+      "100000000000000",
+      "0",
+      "100010000000000",
+      "210000000000000",
+      "1000000000000000",
+      "300000000000000",
+      "302706741354536",
+      "101010000000000",
+      "103554710458525",
+      "205440319679394",
+      "11000000000000000",
+      "895180000000000",
+      "1000000000000000",
+      "107723167462766",
+      "500007476962600",
+      "102783929963897",
+      "1000000000000000",
+      "1000000000000000",
+      "100100000000000",
+      "241087485693220",
+      "200162592447593",
+      "101010000000000",
+      "100001583580221",
+      "109225751741688",
+      "1000000000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "200000000000000",
+      "1000000000000000",
+      "300050402971230",
+      "210000000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "100010000000000",
+      "1000000000000000",
+      "100008987998757",
+      "1000030000000000",
+      "999997892700000",
+      "1000000000000000",
+      "1000000000000000",
+      "820980000000000",
+      "100000000000000",
+      "209999999928447",
+      "1000000000000000",
+      "100000000000000",
+      "1000030000000000",
+      "310000000000000",
+      "100010000000000",
+      "100000000000000",
+      "100010000000000",
+      "100010000000000",
+      "999600000000000",
+      "210000000000000",
+      "100010000000000",
+      "100000000000000",
+      "1000000000000000",
+      "100010000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "0",
+      "300009229550933",
+      "210000000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "303084513456267",
+      "320007304000000",
+      "1000030001808122",
+      "1000000000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "101010000000000",
+      "103266989039058",
+      "100000000000000",
+      "100010000000000",
+      "101010000000000",
+      "100000000000000",
+      "0",
+      "100000000000000",
+      "210000000000000",
+      "100000000000000",
+      "100010000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "261580000000000",
+      "100010000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "0",
+      "1000030000000000",
+      "100000000000000",
+      "100399173321777",
+      "100010000000000",
+      "100010000000000",
+      "101010000000000",
+      "100000000000000",
+      "100000000000000",
+      "131968497515031",
+      "102356054631953",
+      "100010000000000",
+      "100010000000000",
+      "100010000000000",
+      "363090000000000",
+      "107708382965782",
+      "100010000000000",
+      "300009229550933",
+      "1000000000000000",
+      "156406604527319",
+      "100010000000000",
+      "210000000000000",
+      "209999999928447",
+      "1000000000000000",
+      "300000000000000",
+      "210000000000000",
+      "102530062691127",
+      "1000000000000000",
+      "306310000000000",
+      "1000030000000000",
+      "1000000000000000",
+      "100629765077499",
+      "100010000000000",
+      "101000000000000",
+      "102996104327827",
+      "1000000000000000",
+      "300000000000000",
+      "102915628111954",
+      "101010000000000",
+      "100010000000000",
+      "0",
+      "100010000000000",
+      "300000000000000",
+      "400000000000000",
+      "1000000000000000",
+      "300009229550933",
+      "1000030000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "300050000000000",
+      "101010000000000",
+      "101974393619995",
+      "100000000000000",
+      "130980000000000",
+      "210000000000000",
+      "1000000000000000",
+      "101010000000000",
+      "100010000000000",
+      "300008505949551",
+      "0",
+      "1000000000000000",
+      "107803160677691",
+      "206016443705126",
+      "300000000000000",
+      "100009530827721",
+      "1400019488796815",
+      "235465280986076",
+      "241172774648816",
+      "210000000000000",
+      "101010000000000",
+      "0",
+      "156643707653782",
+      "1000000000000000",
+      "1000000000000000",
+      "100010000000000",
+      "209999999928447",
+      "1000000000000000",
+      "1000000000000000",
+      "0",
+      "100010000000000",
+      "101010000000000",
+      "100010000000000",
+      "1000000000000000",
+      "100000000000000",
+      "1000030000000000",
+      "452840000000000",
+      "1000030000000000",
+      "101869621005068",
+      "100010000000000",
+      "310000000000000",
+      "103080437108418",
+      "1000000000000000",
+      "100010000000000",
+      "100010000000000",
+      "1000030000000000",
+      "210000000000000",
+      "102375881810950",
+      "1000000000000000",
+      "500450000000000",
+      "1000000000000000",
+      "103084259370060",
+      "107548763169303",
+      "100000000000000",
+      "100000000000000",
+      "101010000000000",
+      "169201888283008",
+      "100010000000000",
+      "210000000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "102602616942988",
+      "1000000000000000",
+      "102538130733803",
+      "102310734559559",
+      "1000000000000000",
+      "111117068611583",
+      "152213536254960",
+      "1000000000000000",
+      "1000000000000000",
+      "209999999928447",
+      "100000000000000",
+      "1000000000000000",
+      "101451845000000",
+      "200162542137644",
+      "1000000000000000",
+      "1000000000000000",
+      "1000030000000000",
+      "1000030000000000",
+      "100010000000000",
+      "1000000000000000",
+      "114983938880769",
+      "209999999928447",
+      "1000000000000000",
+      "0",
+      "300000000000000",
+      "100010000000000",
+      "209999999928447",
+      "100000000495009",
+      "200010000000000",
+      "1000000000000000",
+      "100863353042624",
+      "100082808587517",
+      "1000000000000000",
+      "1000000000000000",
+      "300000000000000",
+      "300009229550933",
+      "100000000000000",
+      "1000030000000000",
+      "300000000000000",
+      "209999999928447",
+      "100000000000000",
+      "210000000000000",
+      "100406394715150",
+      "1000000000000000",
+      "100010000000000",
+      "1000000000000000",
+      "100081839478702",
+      "1000030000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "1000030000000000",
+      "1000000000000000",
+      "100019798828817",
+      "110247527572446",
+      "100000000000000",
+      "100000000000000",
+      "1000000000000000",
+      "100000000000000",
+      "100000000000000",
+      "210000000000000",
+      "102949236425914",
+      "200002437358804",
+      "100000000000000",
+      "1000030000000000",
+      "101010000000000",
+      "209999999928447",
+      "214617740733065",
+      "371651526105564",
+      "100050000000000",
+      "200162872315708",
+      "100000000000000",
+      "101010000000000",
+      "100010000000000",
+      "131850626367055",
+      "1000000000000000",
+      "1000030000000000",
+      "310010000000000",
+      "100010000000000",
+      "209999999928447",
+      "100000000000000",
+      "100000000000000",
+      "300000000000000",
+      "210000000000000",
+      "100010000000000",
+      "100010000000000",
+      "1000030000000000",
+      "300000000000000",
+      "100000000000000",
+      "1000010000000000",
+      "202246856004422",
+      "300000000000000",
+      "500450000000000",
+      "100009294869406",
+      "209999999928447",
+      "118509985166834",
+      "100200000000000",
+      "100020000000000",
+      "102898031684019",
+      "100402368633022",
+      "1000000000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "155956285301870",
+      "100010000000000",
+      "300000000000000",
+      "210000000000000",
+      "210000000000000",
+      "102443847973584",
+      "1000030000000000",
+      "206602450729577",
+      "100010000000000",
+      "100000566647680",
+      "1000000000000000",
+      "100010000000000",
+      "210000000000000",
+      "100010000000000",
+      "1000000000000000",
+      "323491516391633",
+      "240000000000000",
+      "900000000000000",
+      "1000000000000000",
+      "0",
+      "218632236172838",
+      "1000000000000000",
+      "100000000000000",
+      "100032393019824",
+      "1000000000000000",
+      "100010000000000",
+      "810000000000000",
+      "1000000000000000",
+      "100010000000000",
+      "0",
+      "200000000000000",
+      "100000000000000",
+      "100000000000000",
+      "1000000000000000",
+      "103017443996226",
+      "1000000000000000",
+      "103439303947174",
+      "100010000000000",
+      "150010000000000",
+      "1000000000000000",
+      "100081557294945",
+      "1000030000000000",
+      "1000030000000000",
+      "805860000000000",
+      "500450000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "1000030000000000",
+      "200000000000000",
+      "1000000000000000",
+      "100010000000000",
+      "0",
+      "210000000000000",
+      "107728908843412",
+      "1000000000000000",
+      "100010000000000",
+      "1000030000000000",
+      "1000000000000000",
+      "100000000000000",
+      "100000000000000",
+      "1000030000000000",
+      "1000000000000000",
+      "209999999928447",
+      "1000030000000000",
+      "277012609611098",
+      "100046775783365",
+      "100000000000000",
+      "209999999928447",
+      "100000000000000",
+      "1000000000000000",
+      "100000000000000",
+      "100000000000000",
+      "100682705230573",
+      "1000000000000000",
+      "101010000000000",
+      "1000030000000000",
+      "1000000000000000",
+      "100000000000000",
+      "102562569672624",
+      "1000000000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "101050000000000",
+      "100050000000000",
+      "0",
+      "101050000000000",
+      "100010000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "0",
+      "101010000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "100082438763781",
+      "100010000000000",
+      "200000000000000",
+      "101958690341914",
+      "1000000000000000",
+      "0",
+      "107742524261474",
+      "300008895026612",
+      "1002255768236962",
+      "300001947123370",
+      "1000030000000000",
+      "209999999928447",
+      "1000000000000000",
+      "100717824190620",
+      "300009229550933",
+      "400000000618302",
+      "100010000000000",
+      "1000000000000000",
+      "100010000000000",
+      "101010000000000",
+      "103202913574426",
+      "0",
+      "210000000000000",
+      "102959849517112",
+      "1000000000000000",
+      "101010000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "100302996184818",
+      "100010000000000",
+      "100000000000000",
+      "100082441234619",
+      "103027554699257",
+      "100840606476107",
+      "210000000000000",
+      "209999999928447",
+      "101010000000000",
+      "192205806766998",
+      "209999999928447",
+      "1000000000000000",
+      "102023151580309",
+      "100010000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "102658505056695",
+      "209999999928447",
+      "301670000000000",
+      "306900000000000",
+      "102530360504031",
+      "100000000000000",
+      "100000000000000",
+      "1000000000000000",
+      "100010000000000",
+      "100010000000000",
+      "1000000000000000",
+      "1000000000000000",
+      "100106735100155",
+      "300000000000000",
+      "1000000000000000",
+      "100010000000000",
+      "209999999928447",
+      "1000000000000000",
+      "1000000000000000",
+      "100000000000000",
+      "1000000000000000",
+      "0",
+      "100010000000000",
+      "102479591353168",
+      "500450000000000",
+      "101010000000000",
+      "100010000000000",
+      "100000000000000",
+      "300000000000000",
+      "100010000000000",
+      "101010000000000",
+      "1000000000000000",
+      "102784030690710",
+      "107769317998614",
+      "1000000000000000",
+      "1000030000000000",
+      "101629406946426",
+      "0",
+      "100000000000000",
+      "999600000000000",
+      "100010000000000",
+      "100000000000000"
+    ],
+    "pots": {
+      "buffer": "78484923781004004",
+      "stakerReward": "692156468394400",
+      "validatorIncentive": "231229329264400"
+    },
+    "treasury": {
+      "dot": "214567945505165134",
+      "usdt": "4995151283210",
+      "usdc": "3170010494411"
+    }
+  }
+}
