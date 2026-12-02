@@ -1,5 +1,5 @@
 {
-  "fetchedAtMs": "1796114566449",
+  "fetchedAtMs": "1796223864292",
   "chains": [
     {
       "chainKey": "pah",
@@ -8,13 +8,15 @@
       "tokenSymbol": "DOT",
       "tokenDecimals": 10,
       "eraMs": 86400000,
-      "round": 389,
+      "round": 391,
       "miner": "14x3h6Vfr1fcW1wcf53K3LiTkMHQUcWQzWLRYAB7AnAehhFN",
       "minerHex": "0xaeb041dd5192e505ed17d657d6414ae6951179d9e04f06f1e9369bc01b5d2522",
-      "rewardPlanck": "53469860785",
-      "blockNum": 23800572,
-      "blockTimestampMs": "1796039304000",
+      "rewardPlanck": "53507160785",
+      "blockNum": 23885636,
+      "blockTimestampMs": "1796212104000",
       "recentTimestampsMs": [
+        "1796212104000",
+        "1796125728000",
         "1796039304000",
         "1795952904000",
         "1795866504000",
@@ -52,11 +54,9 @@
         "1793101752000",
         "1793015352000",
         "1792928952000",
-        "1792842504000",
-        "1792756104000",
-        "1792669752000"
+        "1792842504000"
       ],
-      "rewardedCount": 387
+      "rewardedCount": 389
     },
     {
       "chainKey": "kah",
@@ -65,13 +65,18 @@
       "tokenSymbol": "KSM",
       "tokenDecimals": 12,
       "eraMs": 21600000,
-      "round": 1679,
+      "round": 1684,
       "miner": "DhXbAArcA96hFbfDozvY4kEae1u3ThrGX1UrCNjZ6mW37C9",
       "minerHex": "0x31bb96d1ae7c384362c65f7d8f3b4401a10ec70a12f54f0854793b06d34e606e",
-      "rewardPlanck": "214508126797",
-      "blockNum": 24492780,
-      "blockTimestampMs": "1796110344000",
+      "rewardPlanck": "229362111943",
+      "blockNum": 24544163,
+      "blockTimestampMs": "1796218320000",
       "recentTimestampsMs": [
+        "1796218320000",
+        "1796196744000",
+        "1796175144000",
+        "1796153568000",
+        "1796131944000",
         "1796110344000",
         "1796088792000",
         "1796067144000",
@@ -106,14 +111,9 @@
         "1795440768000",
         "1795419144000",
         "1795397568000",
-        "1795375944000",
-        "1795354344000",
-        "1795332744000",
-        "1795311144000",
-        "1795289544000",
-        "1795267920000"
+        "1795375944000"
       ],
-      "rewardedCount": 1677
+      "rewardedCount": 1682
     },
     {
       "chainKey": "wah",
@@ -122,13 +122,19 @@
       "tokenSymbol": "WND",
       "tokenDecimals": 12,
       "eraMs": 21600000,
-      "round": 2053,
+      "round": 2059,
       "miner": "5CwN2neJityQ3RAWTzkdpMX1u8UbmuzqeuYEL534QBJh53Cb",
       "minerHex": "0x26a2c6e491cf302d687648981d8f15817ab2bf95090c0500ced1653d97600753",
-      "rewardPlanck": "10758142095931",
-      "blockNum": 20071779,
-      "blockTimestampMs": "1796094120000",
+      "rewardPlanck": "10758192095931",
+      "blockNum": 20136273,
+      "blockTimestampMs": "1796223720000",
       "recentTimestampsMs": [
+        "1796223720000",
+        "1796202120000",
+        "1796180520000",
+        "1796158920000",
+        "1796137320000",
+        "1796115720000",
         "1796094120000",
         "1796072520000",
         "1796050920000",
@@ -162,15 +168,9 @@
         "1795446120000",
         "1795424520000",
         "1795402920000",
-        "1795381344000",
-        "1795359744000",
-        "1795338120000",
-        "1795316520000",
-        "1795294920000",
-        "1795273320000",
-        "1795251720000"
+        "1795381344000"
       ],
-      "rewardedCount": 1567
+      "rewardedCount": 1573
     },
     {
       "chainKey": "pas",
@@ -179,13 +179,18 @@
       "tokenSymbol": "PAS",
       "tokenDecimals": 10,
       "eraMs": 21600000,
-      "round": 1658,
+      "round": 1663,
       "miner": "5CwN2neJityQ3RAWTzkdpMX1u8UbmuzqeuYEL534QBJh53Cb",
       "minerHex": "0x26a2c6e491cf302d687648981d8f15817ab2bf95090c0500ced1653d97600753",
       "rewardPlanck": "50095618743",
-      "blockNum": 16453743,
-      "blockTimestampMs": "1796110116000",
+      "blockNum": 16507111,
+      "blockTimestampMs": "1796218116000",
       "recentTimestampsMs": [
+        "1796218116000",
+        "1796196516000",
+        "1796174928000",
+        "1796153328000",
+        "1796131740000",
         "1796110116000",
         "1796088540000",
         "1796066928000",
@@ -220,14 +225,9 @@
         "1795440528000",
         "1795418928000",
         "1795397316000",
-        "1795375728000",
-        "1795354128000",
-        "1795332540000",
-        "1795310928000",
-        "1795289328000",
-        "1795267740000"
+        "1795375728000"
       ],
-      "rewardedCount": 1539
+      "rewardedCount": 1544
     }
   ]
 }
